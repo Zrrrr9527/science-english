@@ -48,14 +48,14 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 <div class="wrap">
-<div style="font-size:12.5px;line-height:1.9;margin:0 0 16px;color:#7d827a"><a href="index.html" style="color:#7d827a;text-decoration:none">← 首页</a>　·　<a href="knowledge.html" style="color:#0f6e63;text-decoration:none">知识体系</a>　·　<a href="standard.html" style="color:#0f6e63;text-decoration:none">教学标准</a>　·　<b style="color:#1a1b19">映射清单</b>　·　<a href="models.html" style="color:#0f6e63;text-decoration:none">范文与例句</a>　·　<a href="glossary.html" style="color:#0f6e63;text-decoration:none">词汇表</a></div>
+<div style="font-size:12.5px;line-height:1.9;margin:0 0 16px;color:#7d827a"><a href="index.html" style="color:#7d827a;text-decoration:none">← 首页</a>　·　<a href="knowledge.html" style="color:#0f6e63;text-decoration:none">知识体系</a>　·　<a href="standard.html" style="color:#0f6e63;text-decoration:none">教学标准</a>　·　<b style="color:#1a1b19">映射清单</b>　·　<a href="models.html" style="color:#0f6e63;text-decoration:none">范文与例句</a>　·　<a href="glossary.html" style="color:#0f6e63;text-decoration:none">词汇表</a>　·　<a href="videos.html" style="color:#0f6e63;text-decoration:none">小视频</a></div>
 
 <h1>标准_v2 → 知识体系：映射与定点修订清单</h1>
 <p class="sub">按「主文件＋派生使用版」的分工做的一次逐项对照。目的不是合并，是确认谁定义、谁呈现，并把冲突一次性清掉。</p>
 <div class="meta">
   <span>2027-01-01 · 终版（含 12-31 小修订、01-01 术语课程映射）</span>
   <span>主文件：知识体系 · v2.6</span>
-  <span>派生版：标准_v2 · v2.4 ｜ 词汇表 · v0.4</span>
+  <span>派生版：标准_v2 · v2.4 ｜ 词汇表 · v0.5 ｜ 小视频 · 12 集</span>
   <span>映射 27 项 · 逐项复核</span>
   <span>11-24：P0 3 / P1 7 ｜ 12-31：P0 2 / P1 4 / P2 2 ｜ 01-01：术语课程映射</span>
 </div>
@@ -287,14 +287,14 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-si
   <thead><tr><th>方向</th><th>落点</th><th>数量</th><th>状态</th></tr></thead>
   <tbody>
     <tr><td>视频 → 词汇／规则</td><td>视频索引页每集卡片下的「相关词汇」区（3–5 条），按目标页标注 词汇／标准／知识／范文</td><td>12 集共 53 条：词汇表 40、教学标准 7、知识体系 5、范文 1</td><td>已生效（链接指向已上线的词汇表／标准／知识／范文页面）</td></tr>
-    <tr><td>词汇 → 视频</td><td>词汇表条目上的「观看相关讲解」回链；覆盖 39 个锚点（核心术语 19、表达 7、误用 7、辨析组 5、误用总节 1）</td><td>11 集有关联（A01 全为指令词，只链教学标准）</td><td><b>预留未激活</b>：12 支 MP4 尚未上线，避免死链接；<span class="mono">VIDEO_ONLINE=False</span> 时词汇表不渲染回链</td></tr>
+    <tr><td>词汇 → 视频</td><td>词汇表条目上的「观看相关讲解」回链；覆盖 39 个锚点（核心术语 19、表达 7、误用 7、辨析组 5、误用总节 1）</td><td>11 集有关联（A01 全为指令词，只链教学标准）</td><td><b>已激活</b>：12 支 MP4 与 videos.html 已上线；<span class="mono">VIDEO_ONLINE=True</span>，回链指向 videos.html#v-集号</td></tr>
   </tbody>
 </table>
 </div>
-<div class="note"><b>原则：</b>① 每集最多 5 条，不做成词汇目录；② 不因为建立关联就往 174 条核心术语里加词——<span class="mono">Compare</span>、<span class="mono">Describe</span> 等指令词链教学标准，<span class="mono">gamete</span>、<span class="mono">faeces</span> 链知识体系，<span class="mono">drag</span> 用范文 SA-PHY-03；③ 视频上线后把 <span class="mono">VIDEO_ONLINE</span> 改为 True、重跑 <span class="mono">build_glossary.py</span> 与 <span class="mono">glossary_qa.py</span>，回链即出现（QA 会检查每个回链锚点与集号）。</div>
+<div class="note"><b>原则：</b>① 每集最多 5 条，不做成词汇目录；② 不因为建立关联就往 174 条核心术语里加词——<span class="mono">Compare</span>、<span class="mono">Describe</span> 等指令词链教学标准，<span class="mono">gamete</span>、<span class="mono">faeces</span> 链知识体系，<span class="mono">drag</span> 用范文 SA-PHY-03；③ 2027-01-01 视频已上线：12 支 MP4（ASCII 文件名，置于站点根目录）与 <span class="mono">videos.html</span> 同一提交部署；词汇表 v0.5 回链激活；QA 核对 39 个回链锚点、12 个视频锚点与全部目标页锚点。</div>
 
 <footer>
-映射基准：知识体系 <b>v2.6</b>（8 章 42 节）／标准_v2 <b>v2.4</b>（4 章 19 节 ＋ 附录）／词汇表 <b>v0.4</b>。<br>
+映射基准：知识体系 <b>v2.6</b>（8 章 42 节）／标准_v2 <b>v2.4</b>（4 章 19 节 ＋ 附录）／词汇表 <b>v0.5</b> ／小视频 12 集（videos.html）。<br>
 <b>本清单反映的是终版状态，不是修改前的工作状态</b>：27 项里 18 项已同步、8 项仅使用版、0 项主文件缺、1 项待核，<b>没有"已完成却仍标待改"的行</b>。<br>
 本清单只处理"两份文件之间的关系"，不重复核验此前已完成的 IB 原文核对；唯一新增的原文核对是 Compare（Biology 2025，124–125 页），其学科边界已在 §二 与 §四 标明。<br>
 <a href="about.html" style="color:inherit">编制说明</a>
