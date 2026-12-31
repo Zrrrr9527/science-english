@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IB 科学英语 · 知识体系 v2.6</title>
+<title>IB 科学英语 · 知识体系</title>
 <style>
 :root{
   --bg:#f7f7f4;
@@ -185,10 +185,35 @@ td strong{color:var(--ink);font-weight:600}
   a{color:inherit;text-decoration:none}
 }
 </style>
+<style id="site-nav-css">
+html{scroll-padding-top:58px}
+.sitebar{position:sticky;top:0;z-index:100;background:rgba(250,249,246,.96);border-bottom:1px solid #e4e0d8;backdrop-filter:saturate(160%) blur(10px);-webkit-backdrop-filter:saturate(160%) blur(10px);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.4;text-align:left}
+.sitebar *{box-sizing:border-box}
+.sitebar-in{max-width:1180px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:16px}
+.sitebar-brand{flex:0 0 auto;font-size:13px;font-weight:700;letter-spacing:.01em;color:#1c1a17;text-decoration:none;white-space:nowrap}
+.sitebar-brand:hover{color:#0f6e63}
+.sitebar-links{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:1px 0}
+.sitebar-links::-webkit-scrollbar{display:none}
+.sitebar-links a{flex:0 0 auto;font-size:12.8px;color:#5f655e;text-decoration:none;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.sitebar-links a:hover{color:#0f6e63;background:#edf4f2}
+.sitebar-links a.on{color:#0f6e63;font-weight:600;background:#e4f0ed}
+.pagetoc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:18px 0 24px;padding:10px 14px;border:1px solid #e4e4dd;border-radius:10px;background:#f6f6f1;font-size:13px;line-height:1.6;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
+.pagetoc:before{content:"本页目录";font-size:11px;letter-spacing:.12em;color:#8a8f86;margin-right:6px;white-space:nowrap}
+.pagetoc a{color:#4b5049;text-decoration:none;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #e4e4df;white-space:nowrap}
+.pagetoc a:hover{color:#0f6e63;border-color:#bad8d1}
+@media (max-width:640px){
+  html{scroll-padding-top:52px}
+  .sitebar-in{padding:7px 12px;gap:10px}
+  .sitebar-brand{font-size:12px}
+  .sitebar-links a{font-size:12px;padding:4px 7px}
+}
+</style>
 </head>
 <body>
+<nav class="sitebar" aria-label="站点导航"><div class="sitebar-in"><a class="sitebar-brand" href="index.html">IB 科学英语</a><div class="sitebar-links"><a href="knowledge.html" class="on" aria-current="page">01 知识体系</a><a href="standard.html">02 教学标准</a><a href="mapping.html">03 映射清单</a><a href="models.html">04 范文与例句</a><a href="glossary.html">05 词汇表</a><a href="videos.html">06 小视频</a><a href="about.html">编制说明</a></div></div></nav>
+
 <div class="wrap">
-<div style="font-size:12.5px;line-height:1.9;margin:0 0 16px;color:#7d827a"><a href="index.html" style="color:#7d827a;text-decoration:none">← 首页</a>　·　<b style="color:#1a1b19">知识体系</b>　·　<a href="standard.html" style="color:#0f6e63;text-decoration:none">教学标准</a>　·　<a href="mapping.html" style="color:#0f6e63;text-decoration:none">映射清单</a>　·　<a href="models.html" style="color:#0f6e63;text-decoration:none">范文与例句</a>　·　<a href="glossary.html" style="color:#0f6e63;text-decoration:none">词汇表</a>　·　<a href="videos.html" style="color:#0f6e63;text-decoration:none">小视频</a></div>
+
 
   <div class="cover">
     <div class="kicker">IB MYP / DP &nbsp;SCIENCE</div>
@@ -201,7 +226,7 @@ td strong{color:var(--ink);font-weight:600}
       <span>程序性表达 <b>42</b> 句</span>
       <span>MYP 标准 <b>4</b> 条</span>
     </div>
-    <div class="ver"><span class="tag">v2.6 · 2027-01-01</span>本版只做学生端一致性修订：3.5 的 Estimate 定义、2.5 的核心术语译名、章节锚点（供词汇表跳转）；不扩章、不扩词表、不新增句型。三类文本已分别标注：<b>有出处的规范描述</b>（依据 IB <i>Glossary of command terms</i>、各学科指南——其中指令动词的 Compare 实际核对到页码的只有 Biology 2025；术语的课程映射见 2.5 审校状态——与 MYP Sciences 课程说明）、<b>通行惯例</b>（课堂与教材常见做法，非硬性规定）、<b>本体系自建的教学分类</b>（四认知梯度、九个功能模块、失分八型、38 条目教学词库，均为教学框架，非 IB 官方分类）。凡未标注出处者，不应引作官方要求。<br><b>v2.6 要点（2027-01-01）：</b>① 3.5 Estimate 改为「在合理假设下给出近似值，可以说明估算依据；不限于数量级」，配套英文表达 <i>Assuming that …, the estimated value is approximately …</i>；② 2.5 核心术语译名与教学标准、词汇表统一：alkali／base、dilute（动词／形容词）、yield／percentage yield、friction、immunity；③ 各节增加锚点（如 #s2-6、#s4-8），供词汇表「知识」链接跳转。<br><b>v2.5：</b>2.5 审校状态更新——174 条已完成 DP Biology／Physics／Chemistry Guide（First assessment 2025）课程映射（238／268 个学科-词条单元有依据、30 个未找到）；<b>课程映射不等于 IB 官方 Glossary 收录</b>。<br><b>v2.4／v2.3（已并入正文）：</b>3.9 六词表与三处数字修正；Criterion D 全称；2.6 核正为十八组；Compare 按 Biology 2025 第 124–125 页限「只要求相同点」；计数 38／40／4；4.8 误差改两维；gene／locus／allele、mitosis、heat／temperature、terminal velocity 术语修订。</div>
+    
   </div>
 
   <div class="toc">
@@ -1213,7 +1238,7 @@ td strong{color:var(--ink);font-weight:600}
     <p style="margin:0"><strong>内部结构</strong>　三层的划分与四标准的对应矩阵是骨架，第二至五章填充其内容，第六章解释跨语言转移的损耗，第七章反向归纳错误类型，第八章处理学段衔接。</p>
   </div>
 
-<footer style="margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3);line-height:1.8">科学英语 · 知识体系 v2.6 ／ 2027-01-01 ｜ <a href="about.html" style="color:inherit">编制说明</a><br>本页为教学材料，非 IB 官方出版物，也不等同于任何考试的评分标准。</footer>
+<footer style="margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3);line-height:1.8">IB 科学英语 · 知识体系 ｜ <a href="about.html" style="color:inherit">编制说明</a><br>本页为教学材料，非 IB 官方出版物，也不等同于任何考试的评分标准。</footer>
 
 </div>
 </body>

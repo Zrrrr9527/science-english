@@ -1,6 +1,28 @@
 <!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IB 科学英语 · 词汇表 v0.5</title><style>
+<title>IB 科学英语 · 词汇表</title><style id="site-nav-css">
+html{scroll-padding-top:58px}
+.sitebar{position:sticky;top:0;z-index:100;background:rgba(250,249,246,.96);border-bottom:1px solid #e4e0d8;backdrop-filter:saturate(160%) blur(10px);-webkit-backdrop-filter:saturate(160%) blur(10px);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.4;text-align:left}
+.sitebar *{box-sizing:border-box}
+.sitebar-in{max-width:1180px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:16px}
+.sitebar-brand{flex:0 0 auto;font-size:13px;font-weight:700;letter-spacing:.01em;color:#1c1a17;text-decoration:none;white-space:nowrap}
+.sitebar-brand:hover{color:#0f6e63}
+.sitebar-links{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:1px 0}
+.sitebar-links::-webkit-scrollbar{display:none}
+.sitebar-links a{flex:0 0 auto;font-size:12.8px;color:#5f655e;text-decoration:none;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.sitebar-links a:hover{color:#0f6e63;background:#edf4f2}
+.sitebar-links a.on{color:#0f6e63;font-weight:600;background:#e4f0ed}
+.pagetoc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:18px 0 24px;padding:10px 14px;border:1px solid #e4e4dd;border-radius:10px;background:#f6f6f1;font-size:13px;line-height:1.6;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
+.pagetoc:before{content:"本页目录";font-size:11px;letter-spacing:.12em;color:#8a8f86;margin-right:6px;white-space:nowrap}
+.pagetoc a{color:#4b5049;text-decoration:none;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #e4e4df;white-space:nowrap}
+.pagetoc a:hover{color:#0f6e63;border-color:#bad8d1}
+@media (max-width:640px){
+  html{scroll-padding-top:52px}
+  .sitebar-in{padding:7px 12px;gap:10px}
+  .sitebar-brand{font-size:12px}
+  .sitebar-links a{font-size:12px;padding:4px 7px}
+}
+</style><style>
 :root{
   --bg:#f7f7f4;--paper:#fff;--ink:#1a1b19;--ink2:#43463f;--ink3:#7d827a;--ink4:#a8ada4;
   --line:#e4e4dd;--line2:#eef0ea;--accent:#0f6e63;--accent2:#0a4f47;--soft:#eaf4f2;--soft2:#f4faf9;
@@ -30,15 +52,8 @@ a{color:var(--accent)}
 .tag.tch{background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn-line)}
 .tag.pd{background:#f2f2ee;color:#5d6159;border:1px solid #e0e0d8}
 
-.nav{position:sticky;top:0;z-index:30;background:rgba(247,247,244,.95);
-  backdrop-filter:saturate(180%) blur(10px);-webkit-backdrop-filter:saturate(180%) blur(10px);
-  border-bottom:1px solid var(--line);margin:0 -20px 26px;padding:10px 20px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
-.nav a{text-decoration:none;color:var(--ink2);white-space:nowrap}
-.nav a:hover{color:var(--accent)}
-.nav .sep{color:var(--line)}
-
-.search{margin:0 0 26px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.search input{flex:1;min-width:220px;font:inherit;font-size:15px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+..search{margin:0 0 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.search input{width:100%;min-width:0;font:inherit;font-size:15px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
 .search input:focus{outline:none;border-color:var(--accent)}
 .search .cnt{font-size:12.5px;color:var(--ink3);white-space:nowrap}
 
@@ -121,18 +136,14 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 .foot{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);font-size:12.6px;color:var(--ink3)}
 .hide{display:none !important}
 .empty{display:none;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;color:var(--ink3);font-size:14px;margin:10px 0}
-</style></head><body><div class="wrap">
+</style></head><body><nav class="sitebar" aria-label="站点导航"><div class="sitebar-in"><a class="sitebar-brand" href="index.html">IB 科学英语</a><div class="sitebar-links"><a href="knowledge.html">01 知识体系</a><a href="standard.html">02 教学标准</a><a href="mapping.html">03 映射清单</a><a href="models.html">04 范文与例句</a><a href="glossary.html" class="on" aria-current="page">05 词汇表</a><a href="videos.html">06 小视频</a><a href="about.html">编制说明</a></div></div></nav><div class="wrap">
 <header class="cover">
 <div class="kick">IB MYP / DP SCIENCE · GLOSSARY</div>
 <h1>科学英语词汇表</h1>
 <p class="lead">遇到一个英文科学术语时，查它是什么、和谁容易混、答案里怎么用。定义一律引《知识体系》，例句引《范文与例句》与《标准_v2》——<b>本页不新造定义</b>。</p>
-<div class="ver"><span>版本 <b>v0.5</b></span><span>更新 <b>2027-01-01</b></span><span>核心术语 <b>174</b></span><span>易混辨析 <b>32</b> 组</span><span>常用表达 <b>30</b></span><span>常见误用 <b>15</b></span></div>
+<div class="ver"><span>核心术语 <b>174</b></span><span>易混辨析 <b>32</b> 组</span><span>常用表达 <b>30</b></span><span>常见误用 <b>15</b></span></div>
 </header>
-<div class="legend note"><b>来源状态（每条只标一种）</b>　<span class="tag off">Official</span> 有 IB 原始文件依据（学科／版本／首考年／页码）　<span class="tag bk">Textbook</span> 来自可靠学科教材　<span class="tag tch">Teaching</span> 本体系的教学解释／教学整理　<span class="tag pd">Pending</span> 尚待核验<br>本版来源状态仍只用 <b>Teaching</b>：<b>Official 0 条、Textbook 0 条、Pending 0 条</b>。174 条术语是<b>跨模块核心术语的教学选编，不是 IB 完整课纲词表</b>。<br><b>课程映射（2027-01-01）：</b>174 条已完成 DP Biology / Physics / Chemistry Guide（First assessment 2025）课程映射——268 个学科-词条单元中 238 个有依据、30 个未找到独立条目（涉 15 个词条）。<b>课程映射不等于 IB 官方 Glossary 收录</b>（详见 05 节）。不同学科的术语定义，以对应课程与教材为准。</div>
-<nav class="nav">
-<a href="index.html">首页</a><span class="sep">·</span><a href="knowledge.html">01 知识体系</a><span class="sep">·</span><a href="standard.html">02 教学标准</a><span class="sep">·</span><a href="mapping.html">03 映射清单</a><span class="sep">·</span><a href="models.html">04 范文与例句</a><span class="sep">·</span><b>05 词汇表</b><span class="sep">·</span><a href="videos.html">06 小视频</a>
-<span class="sep">|</span> <a href="#s1">核心术语</a> <a href="#s2">易混辨析</a> <a href="#s3">常用表达</a> <a href="#s4">常见误用</a> <a href="#s5">课程映射</a>
-</nav>
+<nav class="pagetoc" aria-label="本页目录"><a href="#s1">01 核心术语</a><a href="#s2">02 易混辨析</a><a href="#s3">03 常用表达</a><a href="#s4">04 常见误用</a><a href="#s5">05 课程映射与来源</a></nav>
 <div class="search"><input id="q" type="search" placeholder="查词：输入英文或中文，如 allele、电阻、排遗" autocomplete="off"><span class="cnt" id="cnt">共 251 条</span></div>
 <section id="s1"><h2><span class="num">01</span>核心术语 <small style="font-size:13px;color:var(--ink3);font-weight:400">174 条 · 按学科分块</small></h2>
 <p class="sec-lead">词条来自知识体系 2.4／2.5（跨模块高频骨架词）。中文是对应译名；需要辨析的，见第二层；带「知识」的，直接跳到知识体系中对应的详细解释。</p>
@@ -875,7 +886,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="note w"><b>本版没有做／仍待办：</b>课程映射已完成，但它不等于 Glossary 收录，Official 仍 0 条；同一份工作簿的 5 条译名修订已并入（alkali/base、dilute、yield、refute the hypothesis、friction），「拆成独立词条／按词性拆分」的建议未做（会改 174 条计数），55 条「补充限定」尚未并入；未引教材书目，故不标 Textbook；Physics／Chemistry 的 Compare 仍为 PENDING；12 集小视频已上线（视频页），核心术语／辨析卡／常用表达／常见误用均带「观看相关讲解」回链，每集视频页也列出 3–5 条相关词汇。</div>
 <p class="sec-lead">维护：词表数据在 <span class="mono">science_glossary_data.py</span>；课程映射在 <span class="mono">science_glossary_mapping.py</span>（由 <span class="mono">export_glossary_mapping.py</span> 从工作簿导出，不自改）。改完跑 <span class="mono">build_glossary.py</span> 重生成、<span class="mono">glossary_qa.py</span> 自检（含与工作簿逐格回比）。</p>
 </section>
-<footer class="foot">Science English Glossary · v0.5 ／ 2027-01-01 ｜ 定义引《知识体系》v2.6 ／ 例句引《范文与例句》《标准_v2》｜ <a href="about.html" style="color:inherit">编制说明</a><br>本页为教学材料，非 IB 官方出版物。</footer>
+<footer class="foot">科学英语词汇表 ｜ 定义引《知识体系》／ 例句引《范文与例句》《标准_v2》｜ <a href="about.html" style="color:inherit">编制说明与版本记录</a><br>本页为教学材料，非 IB 官方出版物。</footer>
 </div>
 <script>
 (function(){

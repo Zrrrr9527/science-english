@@ -45,19 +45,41 @@ background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;display:fle
 footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:12.8px;color:var(--ink3);line-height:1.8}
 @media print{body{background:#fff;font-size:9.6pt}.wrap{max-width:none;padding:0}h2{break-after:avoid}table,.note,li{break-inside:avoid}}
 </style>
+<style id="site-nav-css">
+html{scroll-padding-top:58px}
+.sitebar{position:sticky;top:0;z-index:100;background:rgba(250,249,246,.96);border-bottom:1px solid #e4e0d8;backdrop-filter:saturate(160%) blur(10px);-webkit-backdrop-filter:saturate(160%) blur(10px);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.4;text-align:left}
+.sitebar *{box-sizing:border-box}
+.sitebar-in{max-width:1180px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:16px}
+.sitebar-brand{flex:0 0 auto;font-size:13px;font-weight:700;letter-spacing:.01em;color:#1c1a17;text-decoration:none;white-space:nowrap}
+.sitebar-brand:hover{color:#0f6e63}
+.sitebar-links{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:1px 0}
+.sitebar-links::-webkit-scrollbar{display:none}
+.sitebar-links a{flex:0 0 auto;font-size:12.8px;color:#5f655e;text-decoration:none;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.sitebar-links a:hover{color:#0f6e63;background:#edf4f2}
+.sitebar-links a.on{color:#0f6e63;font-weight:600;background:#e4f0ed}
+.pagetoc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:18px 0 24px;padding:10px 14px;border:1px solid #e4e4dd;border-radius:10px;background:#f6f6f1;font-size:13px;line-height:1.6;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
+.pagetoc:before{content:"本页目录";font-size:11px;letter-spacing:.12em;color:#8a8f86;margin-right:6px;white-space:nowrap}
+.pagetoc a{color:#4b5049;text-decoration:none;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #e4e4df;white-space:nowrap}
+.pagetoc a:hover{color:#0f6e63;border-color:#bad8d1}
+@media (max-width:640px){
+  html{scroll-padding-top:52px}
+  .sitebar-in{padding:7px 12px;gap:10px}
+  .sitebar-brand{font-size:12px}
+  .sitebar-links a{font-size:12px;padding:4px 7px}
+}
+</style>
 </head>
 <body>
+<nav class="sitebar" aria-label="站点导航"><div class="sitebar-in"><a class="sitebar-brand" href="index.html">IB 科学英语</a><div class="sitebar-links"><a href="knowledge.html">01 知识体系</a><a href="standard.html">02 教学标准</a><a href="mapping.html" class="on" aria-current="page">03 映射清单</a><a href="models.html">04 范文与例句</a><a href="glossary.html">05 词汇表</a><a href="videos.html">06 小视频</a><a href="about.html">编制说明</a></div></div></nav>
+
 <div class="wrap">
-<div style="font-size:12.5px;line-height:1.9;margin:0 0 16px;color:#7d827a"><a href="index.html" style="color:#7d827a;text-decoration:none">← 首页</a>　·　<a href="knowledge.html" style="color:#0f6e63;text-decoration:none">知识体系</a>　·　<a href="standard.html" style="color:#0f6e63;text-decoration:none">教学标准</a>　·　<b style="color:#1a1b19">映射清单</b>　·　<a href="models.html" style="color:#0f6e63;text-decoration:none">范文与例句</a>　·　<a href="glossary.html" style="color:#0f6e63;text-decoration:none">词汇表</a>　·　<a href="videos.html" style="color:#0f6e63;text-decoration:none">小视频</a></div>
+
 
 <h1>标准_v2 → 知识体系：映射与定点修订清单</h1>
 <p class="sub">按「主文件＋派生使用版」的分工做的一次逐项对照。目的不是合并，是确认谁定义、谁呈现，并把冲突一次性清掉。</p>
 <div class="meta">
-  <span>2027-01-01 · 终版（含 12-31 小修订、01-01 术语课程映射）</span>
-  <span>主文件：知识体系 · v2.6</span>
-  <span>派生版：标准_v2 · v2.4 ｜ 词汇表 · v0.5 ｜ 小视频 · 12 集</span>
-  <span>映射 27 项 · 逐项复核</span>
-  <span>11-24：P0 3 / P1 7 ｜ 12-31：P0 2 / P1 4 / P2 2 ｜ 01-01：术语课程映射</span>
+  <span>27 项映射 · 逐项复核</span>
+  <span>版本与修订记录见 <a href="about.html" style="color:inherit">编制说明</a></span>
 </div>
 
 <h2>一、定位与维护规则</h2>
@@ -294,7 +316,7 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-si
 <div class="note"><b>原则：</b>① 每集最多 5 条，不做成词汇目录；② 不因为建立关联就往 174 条核心术语里加词——<span class="mono">Compare</span>、<span class="mono">Describe</span> 等指令词链教学标准，<span class="mono">gamete</span>、<span class="mono">faeces</span> 链知识体系，<span class="mono">drag</span> 用范文 SA-PHY-03；③ 2027-01-01 视频已上线：12 支 MP4（ASCII 文件名，置于站点根目录）与 <span class="mono">videos.html</span> 同一提交部署；词汇表 v0.5 回链激活；QA 核对 39 个回链锚点、12 个视频锚点与全部目标页锚点。</div>
 
 <footer>
-映射基准：知识体系 <b>v2.6</b>（8 章 42 节）／标准_v2 <b>v2.4</b>（4 章 19 节 ＋ 附录）／词汇表 <b>v0.5</b> ／小视频 12 集（videos.html）。<br>
+映射基准：知识体系（8 章 42 节）／标准_v2（4 章 19 节 ＋ 附录）／词汇表 ／小视频 12 集。<br>
 <b>本清单反映的是终版状态，不是修改前的工作状态</b>：27 项里 18 项已同步、8 项仅使用版、0 项主文件缺、1 项待核，<b>没有"已完成却仍标待改"的行</b>。<br>
 本清单只处理"两份文件之间的关系"，不重复核验此前已完成的 IB 原文核对；唯一新增的原文核对是 Compare（Biology 2025，124–125 页），其学科边界已在 §二 与 §四 标明。<br>
 <a href="about.html" style="color:inherit">编制说明</a>

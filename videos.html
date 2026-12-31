@@ -29,13 +29,32 @@ button:hover,button.on{border-color:var(--accent);color:var(--accent)}
 .card .rel-list a:hover{border-bottom-style:solid}
 .card .rel-list a i{font-style:normal;font-size:10.5px;color:var(--muted);margin-left:3px}
 footer{padding:24px 36px 50px;border-top:1px solid var(--rule);color:var(--muted);font-size:13px;line-height:1.9}
-.sitenav{font-size:13px;color:var(--muted);margin-bottom:16px}
-.sitenav a{color:var(--muted);text-decoration:none;border-bottom:1px dotted #c9b9a6}
-.sitenav a:hover{color:var(--accent);border-bottom-style:solid}
+</style><style id="site-nav-css">
+html{scroll-padding-top:58px}
+.sitebar{position:sticky;top:0;z-index:100;background:rgba(250,249,246,.96);border-bottom:1px solid #e4e0d8;backdrop-filter:saturate(160%) blur(10px);-webkit-backdrop-filter:saturate(160%) blur(10px);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.4;text-align:left}
+.sitebar *{box-sizing:border-box}
+.sitebar-in{max-width:1180px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:16px}
+.sitebar-brand{flex:0 0 auto;font-size:13px;font-weight:700;letter-spacing:.01em;color:#1c1a17;text-decoration:none;white-space:nowrap}
+.sitebar-brand:hover{color:#0f6e63}
+.sitebar-links{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:1px 0}
+.sitebar-links::-webkit-scrollbar{display:none}
+.sitebar-links a{flex:0 0 auto;font-size:12.8px;color:#5f655e;text-decoration:none;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.sitebar-links a:hover{color:#0f6e63;background:#edf4f2}
+.sitebar-links a.on{color:#0f6e63;font-weight:600;background:#e4f0ed}
+.pagetoc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:18px 0 24px;padding:10px 14px;border:1px solid #e4e4dd;border-radius:10px;background:#f6f6f1;font-size:13px;line-height:1.6;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
+.pagetoc:before{content:"本页目录";font-size:11px;letter-spacing:.12em;color:#8a8f86;margin-right:6px;white-space:nowrap}
+.pagetoc a{color:#4b5049;text-decoration:none;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #e4e4df;white-space:nowrap}
+.pagetoc a:hover{color:#0f6e63;border-color:#bad8d1}
+@media (max-width:640px){
+  html{scroll-padding-top:52px}
+  .sitebar-in{padding:7px 12px;gap:10px}
+  .sitebar-brand{font-size:12px}
+  .sitebar-links a{font-size:12px;padding:4px 7px}
+}
 </style></head><body>
-<header><nav class="sitenav"><a href="index.html">← 学习资源首页</a>　·　<a href="knowledge.html">01 知识体系</a>　·　<a href="standard.html">02 教学标准</a>　·　<a href="models.html">04 范文与例句</a>　·　<a href="glossary.html">05 词汇表</a>　·　<a href="about.html">编制说明</a></nav>
-<h1>IB 科学英语 · 12 支小视频</h1>
-<p>口径来自知识体系 v2.6 / 标准_v2 v2.4 / 范文与例句 v1.1 ｜ 每集附相关词汇（3–5 条），点击直达词汇表／教学标准／知识体系／范文 ｜ 先问一句，再看图，自己判一判（停一拍揭晓答案），最后跟读一句英文</p></header>
+<nav class="sitebar" aria-label="站点导航"><div class="sitebar-in"><a class="sitebar-brand" href="index.html">IB 科学英语</a><div class="sitebar-links"><a href="knowledge.html">01 知识体系</a><a href="standard.html">02 教学标准</a><a href="mapping.html">03 映射清单</a><a href="models.html">04 范文与例句</a><a href="glossary.html">05 词汇表</a><a href="videos.html" class="on" aria-current="page">06 小视频</a><a href="about.html">编制说明</a></div></div></nav>
+<header><h1>IB 科学英语 · 12 支小视频</h1>
+<p>IB MYP / DP 科学英语 ｜ 每集附相关词汇（3–5 条），点击直达词汇表／教学标准／知识体系／范文 ｜ 先问一句，再看图，自己判一判（停一拍揭晓答案），最后跟读一句英文</p></header>
 <div class="bar"><button class="on" data-filter="all">全部</button><button data-filter="指令词">指令词</button><button data-filter="科学概念">科学概念</button><button data-filter="数据与误差">数据与误差</button><button data-filter="输出端">输出端</button><span id="count"></span></div>
 <div class="grid"><article class="card" id="v-A01" data-mod="指令词" data-id="A01">
   <div class="no">A01</div>
@@ -157,8 +176,7 @@ footer{padding:24px 36px 50px;border-top:1px solid var(--rule);color:var(--muted
     <div class="rel"><div class="rel-h">相关词汇</div><div class="rel-list"><a href="https://zrrrr9527.github.io/science-english/glossary.html#e-the-data-support" title="词汇表 · the data support">the data support<i>词汇</i></a><a href="https://zrrrr9527.github.io/science-english/knowledge.html#s5-1" title="知识体系 · units（七个基本量）">units（七个基本量）<i>知识</i></a><a href="https://zrrrr9527.github.io/science-english/knowledge.html#s5-2" title="知识体系 · significant figures">significant figures<i>知识</i></a><a href="https://zrrrr9527.github.io/science-english/glossary.html#s4" title="词汇表 · scientific terminology">scientific terminology<i>词汇</i></a></div></div>
   </div>
 </article></div>
-<footer>12 支视频为程序化渲染生成，无 AI 生成图片或视频；英文句用 en-GB 语音朗读。 ｜
-每集的「相关词汇」由统一映射生成，点击可跳到词汇表、教学标准、知识体系或范文。 ｜
+<footer>每集附 3–5 条相关词汇，点击可跳到词汇表、教学标准、知识体系或范文。 ｜
 <a href="index.html">学习资源首页</a> · <a href="glossary.html">科学英语词汇表</a> · <a href="about.html">编制说明</a></footer>
 <script>
 var bs=document.querySelectorAll('.bar button'),cs=document.querySelectorAll('.card'),c=document.getElementById('count');

@@ -41,6 +41,11 @@ td a{color:var(--accent);text-decoration:none}
 footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:12.4px;color:var(--ink3);line-height:1.8}
 footer a{color:var(--ink3)}
 footer a:hover{color:var(--accent)}
+details{margin:14px 0 4px;padding-top:12px;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-size:13.5px;color:var(--ink3);font-weight:600;line-height:1.8}
+details h3{font-size:14.5px;margin:16px 0 4px;color:var(--ink)}
+details p{font-size:12.8px;color:var(--ink3);line-height:1.78;margin:0 0 8px}
+details ul{font-size:12.8px;color:var(--ink3)}
 @media (max-width:480px){
   .wrap{padding:28px 16px 60px}
   h1{font-size:25px}
@@ -48,12 +53,35 @@ footer a:hover{color:var(--accent)}
   th,td{padding:8px 9px}
 }
 </style>
+<style id="site-nav-css">
+html{scroll-padding-top:58px}
+.sitebar{position:sticky;top:0;z-index:100;background:rgba(250,249,246,.96);border-bottom:1px solid #e4e0d8;backdrop-filter:saturate(160%) blur(10px);-webkit-backdrop-filter:saturate(160%) blur(10px);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.4;text-align:left}
+.sitebar *{box-sizing:border-box}
+.sitebar-in{max-width:1180px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:16px}
+.sitebar-brand{flex:0 0 auto;font-size:13px;font-weight:700;letter-spacing:.01em;color:#1c1a17;text-decoration:none;white-space:nowrap}
+.sitebar-brand:hover{color:#0f6e63}
+.sitebar-links{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:1px 0}
+.sitebar-links::-webkit-scrollbar{display:none}
+.sitebar-links a{flex:0 0 auto;font-size:12.8px;color:#5f655e;text-decoration:none;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.sitebar-links a:hover{color:#0f6e63;background:#edf4f2}
+.sitebar-links a.on{color:#0f6e63;font-weight:600;background:#e4f0ed}
+.pagetoc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:18px 0 24px;padding:10px 14px;border:1px solid #e4e4dd;border-radius:10px;background:#f6f6f1;font-size:13px;line-height:1.6;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
+.pagetoc:before{content:"本页目录";font-size:11px;letter-spacing:.12em;color:#8a8f86;margin-right:6px;white-space:nowrap}
+.pagetoc a{color:#4b5049;text-decoration:none;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #e4e4df;white-space:nowrap}
+.pagetoc a:hover{color:#0f6e63;border-color:#bad8d1}
+@media (max-width:640px){
+  html{scroll-padding-top:52px}
+  .sitebar-in{padding:7px 12px;gap:10px}
+  .sitebar-brand{font-size:12px}
+  .sitebar-links a{font-size:12px;padding:4px 7px}
+}
+</style>
 </head>
 <body>
+<nav class="sitebar" aria-label="站点导航"><div class="sitebar-in"><a class="sitebar-brand" href="index.html">IB 科学英语</a><div class="sitebar-links"><a href="knowledge.html">01 知识体系</a><a href="standard.html">02 教学标准</a><a href="mapping.html">03 映射清单</a><a href="models.html">04 范文与例句</a><a href="glossary.html">05 词汇表</a><a href="videos.html">06 小视频</a><a href="about.html" class="on" aria-current="page">编制说明</a></div></div></nav>
 <div class="wrap">
 
   <div class="kick">IB MYP / DP SCIENCE · ABOUT</div>
-  <div class="back"><a href="index.html">← 返回首页</a></div>
   <h1>编制说明</h1>
   <p class="lead">这个网站做什么、内容从哪里来，以及哪些是 IB 文件里的说法、哪些是本体系的教学整理。</p>
 
@@ -113,7 +141,28 @@ footer a:hover{color:var(--accent)}
   <div class="note"><b>关于「官方」二字：</b>页面里凡标为「官方」的内容，都给出学科、版本、首考年份与页码；无法取得原文的标 <b>PENDING</b>。没有标注的内容不得引作 IB 官方要求。课程映射只说明「某词在 Guide 的课程内容或技能中是否有依据」，不等于官方词汇表收录。</div>
 
   <h2>版本与维护</h2>
-  <p>当前版本：知识体系 v2.6 ／ 教学标准 v2.4 ／ 映射清单（未升版）／ 范文与例句 v1.1 ／ 词汇表 v0.5 ／ 小视频（12 集）。更新日期：2027-01-01。内部审校与修订记录保留在映射清单及各页版本说明中。</p>
+  <p>当前版本：知识体系 v2.6 ／ 教学标准 v2.4 ／ 映射清单（未升版）／ 范文与例句 v1.1 ／ 词汇表 v0.5 ／ 小视频（12 集）。更新日期：2027-01-01。各内容页不再显示版本修订说明；需要查修订内容时，展开下面的记录。内部审校与逐项修订记录保留在映射清单。</p>
+
+  <details>
+    <summary>版本修订记录（备查）</summary>
+    <h3>知识体系 v2.6（2027-01-01）</h3>
+    <p>只做学生端一致性修订：3.5 的 Estimate 定义、2.5 的核心术语译名、章节锚点（供词汇表跳转）；不扩章、不扩词表、不新增句型。三类文本分别标注：有出处的规范描述（依据 IB Glossary of command terms、各学科指南——其中指令动词 Compare 实际核对到页码的只有 Biology 2025；术语课程映射见 2.5 审校状态——与 MYP Sciences 课程说明）、通行惯例（课堂与教材常见做法，非硬性规定）、本体系自建的教学分类（四认知梯度、九个功能模块、失分八型、38 条目教学词库，均为教学框架，非 IB 官方分类）。凡未标注出处者，不应引作官方要求。</p>
+    <p>v2.6 要点：① 3.5 Estimate 改为「在合理假设下给出近似值，可以说明估算依据；不限于数量级」，配套英文表达 Assuming that …, the estimated value is approximately …；② 2.5 核心术语译名与教学标准、词汇表统一：alkali／base、dilute（动词／形容词）、yield／percentage yield、friction、immunity；③ 各节增加锚点（如 #s2-6、#s4-8），供词汇表「知识」链接跳转。</p>
+    <p>v2.5：2.5 审校状态更新——174 条已完成 DP Biology／Physics／Chemistry Guide（First assessment 2025）课程映射（238／268 个学科-词条单元有依据、30 个未找到）；课程映射不等于 IB 官方 Glossary 收录。</p>
+    <p>v2.4／v2.3（已并入正文）：3.9 六词表与三处数字修正；Criterion D 全称；2.6 核正为十八组；Compare 按 Biology 2025 第 124–125 页限「只要求相同点」；计数 38／40／4；4.8 误差改两维；gene／locus／allele、mitosis、heat／temperature、terminal velocity 术语修订。</p>
+
+    <h3>教学标准 v2.4（2027-01-01）</h3>
+    <p>规模：词条 174（25 核心 + 6 扩展）、句式 42；适用 MYP 科学 / DP 理科。修订：① 3.2 核心术语译名与知识体系 2.6／词汇表统一（alkali／base、dilute、yield、friction、immunity）；② 2.1 Estimate 释义与知识体系 3.5 一致：在合理假设下给出近似值，不限于数量级；③ 其余术语、指令动词分组与答题规则未改。v2.3／v2.2／v2.1 的修订（六词表数字、Suggest／Explain 措辞、Compare 定义限 Biology 2025、Compare 卡移入 AO3、Evaluate 条件化、因果句法、三处术语、终端速度等）已并入正文，不再单列。</p>
+
+    <h3>范文与例句 v1.1（2026-11-24，并经 2027-01-01 同步）</h3>
+    <p>规模：单句 36、短答 12、范文 6、质量对照 6 组；性质：教学应用层。v1.1 五处定点修订：① ER-BIO-01 把 undigested material excreted as faeces 改为 egested as faeces——粪便是未消化物质经排遗排出，不是代谢废物经排泄排出，egestion 与 excretion 不能互换；② SA-PHY-04 题目要求 one reason，原答案给了两个，已改为只给空气阻力，并修正「整个下落过程加速度都小于 g」的说法——从静止释放瞬间 v = 0、阻力为零，加速度仍为 g；两个原因与「哪一端延迟」的辨析移入下方提示框；③ ER-PHY-01 数据改为与恒定摩擦模型完全自洽（1.21 → 1.18 m s⁻²），使三行 F / a 与所提模型逐行对上；并补「真实数据还含随机散布，不能全归因于恒定摩擦」的边界；④ §0.2 删去「同义改写常常扣分」，改为「关键术语用错或改变科学含义时可能失分」；⑤ ER-PHY-01 首段删去 through the origin——与后文「模型给出 F 轴截距 0.01 N」直接矛盾；改为 straight-line relationship / increases approximately linearly，结论句的 proportional 一并改为 linear，并补「linear ≠ proportional」一条辨析。2027-01-01 仅同步 SE-PHY-008 欧姆定律例句的 ohmic resistor at constant temperature 条件（直接冲突修正）。</p>
+
+    <h3>词汇表 v0.5（2027-01-01）</h3>
+    <p>v0.5：12 集小视频上线，39 个条目锚点增加「观看相关讲解」回链；视频页每集列 3–5 条相关词汇。v0.4：核心术语、常用表达、常见误用增加条目锚点（t-／e-／m-），为视频互链做准备。v0.3：欧姆定律例句补 ohmic resistor at constant temperature 条件；核心术语增加「知识」链接。v0.2：完成 174 条术语的 DP 三科 2025 Guide 课程映射（238／268 个学科-词条单元有依据，30 个未找到独立条目，涉 15 个词条）；按审校修订 5 处译名（alkali／base、dilute、yield、refute the hypothesis、friction）。v0.1：新增第五页，174 术语 / 32 组辨析 / 30 表达 / 15 误用。</p>
+
+    <h3>小视频与站点（2027-01-01）</h3>
+    <p>12 支小视频上线（videos.html，12 支 MP4 置于站点根目录），每集约 1 分钟，结构为「问题钩子 → 图示讲解 → 自测揭晓 → 英文句跟读」。首页新增 06 卡片，各子页统一顶部站点导航；词汇表页内目录独立。各内容页的版本修订说明统一移入本页。</p>
+  </details>
 
   <footer>
     <a href="index.html">返回首页</a> ｜ 全部内容为教学材料，非 IB 官方出版物，也不等同于任何考试的评分标准。
