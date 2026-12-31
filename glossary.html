@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IB 科学英语 · 词汇表 v0.3</title><style>
+<title>IB 科学英语 · 词汇表 v0.4</title><style>
 :root{
   --bg:#f7f7f4;--paper:#fff;--ink:#1a1b19;--ink2:#43463f;--ink3:#7d827a;--ink4:#a8ada4;
   --line:#e4e4dd;--line2:#eef0ea;--accent:#0f6e63;--accent2:#0a4f47;--soft:#eaf4f2;--soft2:#f4faf9;
@@ -49,7 +49,17 @@ h3{font-size:15.5px;margin:26px 0 8px;color:var(--ink2)}
 
 /* 术语 */
 .terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 18px;margin:8px 0 4px}
-.t{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:5px 2px;border-bottom:1px dashed var(--line);font-size:14.2px}
+.t{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:5px 2px;border-bottom:1px dashed var(--line);font-size:14.2px;scroll-margin-top:70px}
+.t:target,.grp:target,.mis:target{background:#fff4de;box-shadow:inset 3px 0 0 var(--accent)}
+tr.hit{scroll-margin-top:70px}
+tr.hit:target td{background:#fff4de}
+.t a.wv{color:var(--accent);text-decoration:none;font-size:11.5px;margin-left:4px;white-space:nowrap}
+.t a.wv:hover{text-decoration:underline}
+.watch{margin-top:9px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink3);line-height:1.8}
+.watch b{color:var(--ink2);font-weight:600;margin-right:6px}
+.watch a{color:var(--accent);text-decoration:none;margin-right:10px;border-bottom:1px dotted #9cc4bb}
+.watch a:hover{border-bottom-style:solid}
+.eg a.wv{color:var(--accent);text-decoration:none;font-size:12.2px;margin-left:4px;white-space:nowrap}
 .t b{font-weight:600;color:var(--ink)}
 .t span{color:var(--ink3);font-size:13.2px;text-align:right}
 .t a.gl{color:var(--accent);text-decoration:none;font-size:12px;margin-left:2px}
@@ -116,7 +126,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="kick">IB MYP / DP SCIENCE · GLOSSARY</div>
 <h1>科学英语词汇表</h1>
 <p class="lead">遇到一个英文科学术语时，查它是什么、和谁容易混、答案里怎么用。定义一律引《知识体系》，例句引《范文与例句》与《标准_v2》——<b>本页不新造定义</b>。</p>
-<div class="ver"><span>版本 <b>v0.3</b></span><span>更新 <b>2027-01-01</b></span><span>核心术语 <b>174</b></span><span>易混辨析 <b>32</b> 组</span><span>常用表达 <b>30</b></span><span>常见误用 <b>15</b></span></div>
+<div class="ver"><span>版本 <b>v0.4</b></span><span>更新 <b>2027-01-01</b></span><span>核心术语 <b>174</b></span><span>易混辨析 <b>32</b> 组</span><span>常用表达 <b>30</b></span><span>常见误用 <b>15</b></span></div>
 </header>
 <div class="legend note"><b>来源状态（每条只标一种）</b>　<span class="tag off">Official</span> 有 IB 原始文件依据（学科／版本／首考年／页码）　<span class="tag bk">Textbook</span> 来自可靠学科教材　<span class="tag tch">Teaching</span> 本体系的教学解释／教学整理　<span class="tag pd">Pending</span> 尚待核验<br>本版来源状态仍只用 <b>Teaching</b>：<b>Official 0 条、Textbook 0 条、Pending 0 条</b>。174 条术语是<b>跨模块核心术语的教学选编，不是 IB 完整课纲词表</b>。<br><b>课程映射（2027-01-01）：</b>174 条已完成 DP Biology / Physics / Chemistry Guide（First assessment 2025）课程映射——268 个学科-词条单元中 238 个有依据、30 个未找到独立条目（涉 15 个词条）。<b>课程映射不等于 IB 官方 Glossary 收录</b>（详见 05 节）。不同学科的术语定义，以对应课程与教材为准。</div>
 <nav class="nav">
@@ -129,192 +139,192 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <h3 data-cat="0">通用科学方法术语 <small style="font-weight:400;color:var(--ink3)">· 34</small></h3>
 <p class="sec-lead">跨学科方法术语，出现在每一份报告里，复用率最高</p>
 <div class="terms">
-<div class="t hit" data-k="hypothesis 假设 通用科学方法术语"><b>hypothesis <a class="gl" href="#g-hypothesis-prediction-theory" title="易混辨析">↗</a></b><span>假设 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="prediction 预测 通用科学方法术语"><b>prediction <a class="gl" href="#g-hypothesis-prediction-theory" title="易混辨析">↗</a></b><span>预测 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="independent variable 自变量 通用科学方法术语"><b>independent variable</b><span>自变量</span></div>
-<div class="t hit" data-k="dependent variable 因变量 通用科学方法术语"><b>dependent variable</b><span>因变量</span></div>
-<div class="t hit" data-k="controlled variable 控制变量 通用科学方法术语"><b>controlled variable</b><span>控制变量</span></div>
-<div class="t hit" data-k="control group 对照组 通用科学方法术语"><b>control group</b><span>对照组</span></div>
-<div class="t hit" data-k="fair test 公平实验：有意操控自变量、测量因变量，并尽可能控制其他相关变量，避免混杂因素影响结果 通用科学方法术语"><b>fair test</b><span>公平实验：有意操控自变量、测量因变量，并尽可能控制其他相关变量，避免混杂因素影响结果</span></div>
-<div class="t hit" data-k="validity 有效性（是否测到了该测的） 通用科学方法术语"><b>validity</b><span>有效性（是否测到了该测的）</span></div>
-<div class="t hit" data-k="reliability 可靠性（重复是否一致） 通用科学方法术语"><b>reliability</b><span>可靠性（重复是否一致）</span></div>
-<div class="t hit" data-k="accuracy 准确度（与真值的接近程度） 通用科学方法术语"><b>accuracy <a class="gl" href="#g-accuracy-precision" title="易混辨析">↗</a></b><span>准确度（与真值的接近程度） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="precision 精密度（读数的一致程度） 通用科学方法术语"><b>precision <a class="gl" href="#g-accuracy-precision" title="易混辨析">↗</a></b><span>精密度（读数的一致程度） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="resolution 分辨率（仪器最小可读刻度） 通用科学方法术语"><b>resolution</b><span>分辨率（仪器最小可读刻度） <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">知识</a></span></div>
-<div class="t hit" data-k="calibration 校准 通用科学方法术语"><b>calibration</b><span>校准</span></div>
-<div class="t hit" data-k="uncertainty 不确定度 通用科学方法术语"><b>uncertainty</b><span>不确定度 <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">知识</a></span></div>
-<div class="t hit" data-k="systematic error 系统误差 通用科学方法术语"><b>systematic error</b><span>系统误差 <a class="kn" href="knowledge.html#s4-8" title="查看相关知识：知识体系 4.8">知识</a></span></div>
-<div class="t hit" data-k="random error 随机误差 通用科学方法术语"><b>random error</b><span>随机误差 <a class="kn" href="knowledge.html#s4-8" title="查看相关知识：知识体系 4.8">知识</a></span></div>
-<div class="t hit" data-k="raw data 原始数据 通用科学方法术语"><b>raw data</b><span>原始数据</span></div>
-<div class="t hit" data-k="processed data 处理后的数据 通用科学方法术语"><b>processed data</b><span>处理后的数据</span></div>
-<div class="t hit" data-k="anomalous result 异常结果 通用科学方法术语"><b>anomalous result</b><span>异常结果 <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">知识</a></span></div>
-<div class="t hit" data-k="outlier 离群值 通用科学方法术语"><b>outlier</b><span>离群值</span></div>
-<div class="t hit" data-k="trend 趋势 通用科学方法术语"><b>trend</b><span>趋势</span></div>
-<div class="t hit" data-k="gradient 斜率 通用科学方法术语"><b>gradient</b><span>斜率 <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">知识</a></span></div>
-<div class="t hit" data-k="intercept 截距 通用科学方法术语"><b>intercept</b><span>截距</span></div>
-<div class="t hit" data-k="line of best fit 最佳拟合线 通用科学方法术语"><b>line of best fit</b><span>最佳拟合线 <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">知识</a></span></div>
-<div class="t hit" data-k="correlation 相关性 通用科学方法术语"><b>correlation</b><span>相关性 <a class="kn" href="knowledge.html#s5-4" title="查看相关知识：知识体系 5.4">知识</a></span></div>
-<div class="t hit" data-k="extrapolate 外推（向测量范围之外推） 通用科学方法术语"><b>extrapolate</b><span>外推（向测量范围之外推）</span></div>
-<div class="t hit" data-k="interpolate 内插（在测量范围之内推） 通用科学方法术语"><b>interpolate</b><span>内插（在测量范围之内推）</span></div>
-<div class="t hit" data-k="repeat reading 重复读数 通用科学方法术语"><b>repeat reading</b><span>重复读数 <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">知识</a></span></div>
-<div class="t hit" data-k="mean / median / mode 平均数 / 中位数 / 众数 通用科学方法术语"><b>mean / median / mode</b><span>平均数 / 中位数 / 众数</span></div>
-<div class="t hit" data-k="range 极差 通用科学方法术语"><b>range</b><span>极差</span></div>
-<div class="t hit" data-k="support the hypothesis 支持假设 通用科学方法术语"><b>support the hypothesis</b><span>支持假设 <a class="kn" href="knowledge.html#s4-7" title="查看相关知识：知识体系 4.7">知识</a></span></div>
-<div class="t hit" data-k="refute the hypothesis 反驳／证伪假设 通用科学方法术语"><b>refute the hypothesis</b><span>反驳／证伪假设 <a class="kn" href="knowledge.html#s4-7" title="查看相关知识：知识体系 4.7">知识</a></span></div>
-<div class="t hit" data-k="consistent with 与…一致 通用科学方法术语"><b>consistent with</b><span>与…一致 <a class="kn" href="knowledge.html#s5-4" title="查看相关知识：知识体系 5.4">知识</a></span></div>
-<div class="t hit" data-k="within the range tested 在所测范围内 通用科学方法术语"><b>within the range tested</b><span>在所测范围内</span></div>
+<div class="t hit" id="t-hypothesis" data-k="hypothesis 假设 通用科学方法术语"><b>hypothesis <a class="gl" href="#g-hypothesis-prediction-theory" title="易混辨析">↗</a></b><span>假设 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-prediction" data-k="prediction 预测 通用科学方法术语"><b>prediction <a class="gl" href="#g-hypothesis-prediction-theory" title="易混辨析">↗</a></b><span>预测 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-independent-variable" data-k="independent variable 自变量 通用科学方法术语"><b>independent variable</b><span>自变量</span></div>
+<div class="t hit" id="t-dependent-variable" data-k="dependent variable 因变量 通用科学方法术语"><b>dependent variable</b><span>因变量</span></div>
+<div class="t hit" id="t-controlled-variable" data-k="controlled variable 控制变量 通用科学方法术语"><b>controlled variable</b><span>控制变量</span></div>
+<div class="t hit" id="t-control-group" data-k="control group 对照组 通用科学方法术语"><b>control group</b><span>对照组</span></div>
+<div class="t hit" id="t-fair-test" data-k="fair test 公平实验：有意操控自变量、测量因变量，并尽可能控制其他相关变量，避免混杂因素影响结果 通用科学方法术语"><b>fair test</b><span>公平实验：有意操控自变量、测量因变量，并尽可能控制其他相关变量，避免混杂因素影响结果</span></div>
+<div class="t hit" id="t-validity" data-k="validity 有效性（是否测到了该测的） 通用科学方法术语"><b>validity</b><span>有效性（是否测到了该测的）</span></div>
+<div class="t hit" id="t-reliability" data-k="reliability 可靠性（重复是否一致） 通用科学方法术语"><b>reliability</b><span>可靠性（重复是否一致）</span></div>
+<div class="t hit" id="t-accuracy" data-k="accuracy 准确度（与真值的接近程度） 通用科学方法术语"><b>accuracy <a class="gl" href="#g-accuracy-precision" title="易混辨析">↗</a></b><span>准确度（与真值的接近程度） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-precision" data-k="precision 精密度（读数的一致程度） 通用科学方法术语"><b>precision <a class="gl" href="#g-accuracy-precision" title="易混辨析">↗</a></b><span>精密度（读数的一致程度） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-resolution" data-k="resolution 分辨率（仪器最小可读刻度） 通用科学方法术语"><b>resolution</b><span>分辨率（仪器最小可读刻度） <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">知识</a></span></div>
+<div class="t hit" id="t-calibration" data-k="calibration 校准 通用科学方法术语"><b>calibration</b><span>校准</span></div>
+<div class="t hit" id="t-uncertainty" data-k="uncertainty 不确定度 通用科学方法术语"><b>uncertainty</b><span>不确定度 <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">知识</a></span></div>
+<div class="t hit" id="t-systematic-error" data-k="systematic error 系统误差 通用科学方法术语"><b>systematic error</b><span>系统误差 <a class="kn" href="knowledge.html#s4-8" title="查看相关知识：知识体系 4.8">知识</a></span></div>
+<div class="t hit" id="t-random-error" data-k="random error 随机误差 通用科学方法术语"><b>random error</b><span>随机误差 <a class="kn" href="knowledge.html#s4-8" title="查看相关知识：知识体系 4.8">知识</a></span></div>
+<div class="t hit" id="t-raw-data" data-k="raw data 原始数据 通用科学方法术语"><b>raw data</b><span>原始数据</span></div>
+<div class="t hit" id="t-processed-data" data-k="processed data 处理后的数据 通用科学方法术语"><b>processed data</b><span>处理后的数据</span></div>
+<div class="t hit" id="t-anomalous-result" data-k="anomalous result 异常结果 通用科学方法术语"><b>anomalous result</b><span>异常结果 <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">知识</a></span></div>
+<div class="t hit" id="t-outlier" data-k="outlier 离群值 通用科学方法术语"><b>outlier</b><span>离群值</span></div>
+<div class="t hit" id="t-trend" data-k="trend 趋势 通用科学方法术语"><b>trend</b><span>趋势</span></div>
+<div class="t hit" id="t-gradient" data-k="gradient 斜率 通用科学方法术语"><b>gradient</b><span>斜率 <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">知识</a></span></div>
+<div class="t hit" id="t-intercept" data-k="intercept 截距 通用科学方法术语"><b>intercept</b><span>截距</span></div>
+<div class="t hit" id="t-line-of-best-fit" data-k="line of best fit 最佳拟合线 通用科学方法术语"><b>line of best fit</b><span>最佳拟合线 <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">知识</a></span></div>
+<div class="t hit" id="t-correlation" data-k="correlation 相关性 通用科学方法术语"><b>correlation</b><span>相关性 <a class="kn" href="knowledge.html#s5-4" title="查看相关知识：知识体系 5.4">知识</a></span></div>
+<div class="t hit" id="t-extrapolate" data-k="extrapolate 外推（向测量范围之外推） 通用科学方法术语"><b>extrapolate</b><span>外推（向测量范围之外推）</span></div>
+<div class="t hit" id="t-interpolate" data-k="interpolate 内插（在测量范围之内推） 通用科学方法术语"><b>interpolate</b><span>内插（在测量范围之内推）</span></div>
+<div class="t hit" id="t-repeat-reading" data-k="repeat reading 重复读数 通用科学方法术语"><b>repeat reading</b><span>重复读数 <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">知识</a></span></div>
+<div class="t hit" id="t-mean-median-mode" data-k="mean / median / mode 平均数 / 中位数 / 众数 通用科学方法术语"><b>mean / median / mode</b><span>平均数 / 中位数 / 众数</span></div>
+<div class="t hit" id="t-range" data-k="range 极差 通用科学方法术语"><b>range</b><span>极差</span></div>
+<div class="t hit" id="t-support-the-hypothesis" data-k="support the hypothesis 支持假设 通用科学方法术语"><b>support the hypothesis</b><span>支持假设 <a class="kn" href="knowledge.html#s4-7" title="查看相关知识：知识体系 4.7">知识</a></span></div>
+<div class="t hit" id="t-refute-the-hypothesis" data-k="refute the hypothesis 反驳／证伪假设 通用科学方法术语"><b>refute the hypothesis</b><span>反驳／证伪假设 <a class="kn" href="knowledge.html#s4-7" title="查看相关知识：知识体系 4.7">知识</a></span></div>
+<div class="t hit" id="t-consistent-with" data-k="consistent with 与…一致 通用科学方法术语"><b>consistent with</b><span>与…一致 <a class="kn" href="knowledge.html#s5-4" title="查看相关知识：知识体系 5.4">知识</a></span></div>
+<div class="t hit" id="t-within-the-range-tested" data-k="within the range tested 在所测范围内 通用科学方法术语"><b>within the range tested</b><span>在所测范围内</span></div>
 </div>
 <h3 data-cat="1">物理 <small style="font-weight:400;color:var(--ink3)">· 40</small></h3>
 <div class="terms">
-<div class="t hit" data-k="acceleration 加速度 物理"><b>acceleration</b><span>加速度</span></div>
-<div class="t hit" data-k="amplitude 振幅 物理"><b>amplitude</b><span>振幅</span></div>
-<div class="t hit" data-k="capacitance 电容 物理"><b>capacitance</b><span>电容</span></div>
-<div class="t hit" data-k="charge 电荷 物理"><b>charge <a class="gl" href="#g-poly-charge" title="易混辨析">↗</a></b><span>电荷 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="current 电流 物理"><b>current <a class="gl" href="#g-poly-current" title="易混辨析">↗</a></b><span>电流 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="density 密度 物理"><b>density</b><span>密度</span></div>
-<div class="t hit" data-k="displacement 位移 物理"><b>displacement <a class="gl" href="#g-distance-displacement" title="易混辨析">↗</a></b><span>位移 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="efficiency 效率 物理"><b>efficiency</b><span>效率</span></div>
-<div class="t hit" data-k="energy 能量 物理"><b>energy</b><span>能量</span></div>
-<div class="t hit" data-k="force 力 物理"><b>force</b><span>力</span></div>
-<div class="t hit" data-k="frequency 频率 物理"><b>frequency</b><span>频率</span></div>
-<div class="t hit" data-k="friction 摩擦；表示力时用摩擦力 物理"><b>friction</b><span>摩擦；表示力时用摩擦力</span></div>
-<div class="t hit" data-k="gravity 重力 物理"><b>gravity</b><span>重力</span></div>
-<div class="t hit" data-k="half-life 半衰期 物理"><b>half-life</b><span>半衰期</span></div>
-<div class="t hit" data-k="impulse 冲量 物理"><b>impulse</b><span>冲量</span></div>
-<div class="t hit" data-k="inertia 惯性 物理"><b>inertia</b><span>惯性</span></div>
-<div class="t hit" data-k="kinetic energy 动能 物理"><b>kinetic energy</b><span>动能</span></div>
-<div class="t hit" data-k="magnetic field 磁场 物理"><b>magnetic field</b><span>磁场 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="mass 质量 物理"><b>mass <a class="gl" href="#g-mass-weight" title="易混辨析">↗</a></b><span>质量 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="moment 力矩 物理"><b>moment</b><span>力矩</span></div>
-<div class="t hit" data-k="momentum 动量 物理"><b>momentum</b><span>动量</span></div>
-<div class="t hit" data-k="period 周期 物理"><b>period</b><span>周期</span></div>
-<div class="t hit" data-k="potential difference 电势差 物理"><b>potential difference</b><span>电势差 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="potential energy 势能 物理"><b>potential energy</b><span>势能 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="power 功率 物理"><b>power <a class="gl" href="#g-poly-power" title="易混辨析">↗</a></b><span>功率 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="pressure 压强 物理"><b>pressure</b><span>压强</span></div>
-<div class="t hit" data-k="reflection 反射 物理"><b>reflection</b><span>反射</span></div>
-<div class="t hit" data-k="refraction 折射 物理"><b>refraction</b><span>折射</span></div>
-<div class="t hit" data-k="resistance 电阻 物理"><b>resistance <a class="gl" href="#g-poly-resistance" title="易混辨析">↗</a></b><span>电阻 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="resultant force 合力 物理"><b>resultant force</b><span>合力</span></div>
-<div class="t hit" data-k="speed 速率 物理"><b>speed <a class="gl" href="#g-speed-velocity" title="易混辨析">↗</a></b><span>速率 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="temperature 温度 物理"><b>temperature <a class="gl" href="#g-heat-temperature" title="易混辨析">↗</a></b><span>温度 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="tension 张力 物理"><b>tension</b><span>张力</span></div>
-<div class="t hit" data-k="terminal velocity 终端速度 物理"><b>terminal velocity</b><span>终端速度</span></div>
-<div class="t hit" data-k="thermal energy 热能 物理"><b>thermal energy</b><span>热能 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="velocity 速度（矢量） 物理"><b>velocity <a class="gl" href="#g-speed-velocity" title="易混辨析">↗</a></b><span>速度（矢量） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="voltage 电压 物理"><b>voltage</b><span>电压</span></div>
-<div class="t hit" data-k="wavelength 波长 物理"><b>wavelength</b><span>波长</span></div>
-<div class="t hit" data-k="weight 重力（物体所受的引力）；日常语境的&quot;重量&quot;与物理定义不同 物理"><b>weight <a class="gl" href="#g-mass-weight" title="易混辨析">↗</a></b><span>重力（物体所受的引力）；日常语境的&quot;重量&quot;与物理定义不同 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="work 功 物理"><b>work</b><span>功</span></div>
+<div class="t hit" id="t-acceleration" data-k="acceleration 加速度 物理"><b>acceleration</b><span>加速度</span></div>
+<div class="t hit" id="t-amplitude" data-k="amplitude 振幅 物理"><b>amplitude</b><span>振幅</span></div>
+<div class="t hit" id="t-capacitance" data-k="capacitance 电容 物理"><b>capacitance</b><span>电容</span></div>
+<div class="t hit" id="t-charge" data-k="charge 电荷 物理"><b>charge <a class="gl" href="#g-poly-charge" title="易混辨析">↗</a></b><span>电荷 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-current" data-k="current 电流 物理"><b>current <a class="gl" href="#g-poly-current" title="易混辨析">↗</a></b><span>电流 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-density" data-k="density 密度 物理"><b>density</b><span>密度</span></div>
+<div class="t hit" id="t-displacement" data-k="displacement 位移 物理"><b>displacement <a class="gl" href="#g-distance-displacement" title="易混辨析">↗</a></b><span>位移 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-efficiency" data-k="efficiency 效率 物理"><b>efficiency</b><span>效率</span></div>
+<div class="t hit" id="t-energy" data-k="energy 能量 物理"><b>energy</b><span>能量</span></div>
+<div class="t hit" id="t-force" data-k="force 力 物理"><b>force</b><span>力</span></div>
+<div class="t hit" id="t-frequency" data-k="frequency 频率 物理"><b>frequency</b><span>频率</span></div>
+<div class="t hit" id="t-friction" data-k="friction 摩擦；表示力时用摩擦力 物理"><b>friction</b><span>摩擦；表示力时用摩擦力</span></div>
+<div class="t hit" id="t-gravity" data-k="gravity 重力 物理"><b>gravity</b><span>重力</span></div>
+<div class="t hit" id="t-half-life" data-k="half-life 半衰期 物理"><b>half-life</b><span>半衰期</span></div>
+<div class="t hit" id="t-impulse" data-k="impulse 冲量 物理"><b>impulse</b><span>冲量</span></div>
+<div class="t hit" id="t-inertia" data-k="inertia 惯性 物理"><b>inertia</b><span>惯性</span></div>
+<div class="t hit" id="t-kinetic-energy" data-k="kinetic energy 动能 物理"><b>kinetic energy</b><span>动能</span></div>
+<div class="t hit" id="t-magnetic-field" data-k="magnetic field 磁场 物理"><b>magnetic field</b><span>磁场 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-mass" data-k="mass 质量 物理"><b>mass <a class="gl" href="#g-mass-weight" title="易混辨析">↗</a></b><span>质量 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-moment" data-k="moment 力矩 物理"><b>moment</b><span>力矩</span></div>
+<div class="t hit" id="t-momentum" data-k="momentum 动量 物理"><b>momentum</b><span>动量</span></div>
+<div class="t hit" id="t-period" data-k="period 周期 物理"><b>period</b><span>周期</span></div>
+<div class="t hit" id="t-potential-difference" data-k="potential difference 电势差 物理"><b>potential difference</b><span>电势差 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-potential-energy" data-k="potential energy 势能 物理"><b>potential energy</b><span>势能 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-power" data-k="power 功率 物理"><b>power <a class="gl" href="#g-poly-power" title="易混辨析">↗</a></b><span>功率 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-pressure" data-k="pressure 压强 物理"><b>pressure</b><span>压强</span></div>
+<div class="t hit" id="t-reflection" data-k="reflection 反射 物理"><b>reflection</b><span>反射</span></div>
+<div class="t hit" id="t-refraction" data-k="refraction 折射 物理"><b>refraction</b><span>折射</span></div>
+<div class="t hit" id="t-resistance" data-k="resistance 电阻 物理"><b>resistance <a class="gl" href="#g-poly-resistance" title="易混辨析">↗</a></b><span>电阻 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-resultant-force" data-k="resultant force 合力 物理"><b>resultant force</b><span>合力</span></div>
+<div class="t hit" id="t-speed" data-k="speed 速率 物理"><b>speed <a class="gl" href="#g-speed-velocity" title="易混辨析">↗</a></b><span>速率 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-temperature" data-k="temperature 温度 物理"><b>temperature <a class="gl" href="#g-heat-temperature" title="易混辨析">↗</a></b><span>温度 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-tension" data-k="tension 张力 物理"><b>tension</b><span>张力</span></div>
+<div class="t hit" id="t-terminal-velocity" data-k="terminal velocity 终端速度 物理"><b>terminal velocity</b><span>终端速度</span></div>
+<div class="t hit" id="t-thermal-energy" data-k="thermal energy 热能 物理"><b>thermal energy</b><span>热能 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-velocity" data-k="velocity 速度（矢量） 物理"><b>velocity <a class="gl" href="#g-speed-velocity" title="易混辨析">↗</a></b><span>速度（矢量） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-voltage" data-k="voltage 电压 物理"><b>voltage</b><span>电压</span></div>
+<div class="t hit" id="t-wavelength" data-k="wavelength 波长 物理"><b>wavelength</b><span>波长</span></div>
+<div class="t hit" id="t-weight" data-k="weight 重力（物体所受的引力）；日常语境的&quot;重量&quot;与物理定义不同 物理"><b>weight <a class="gl" href="#g-mass-weight" title="易混辨析">↗</a></b><span>重力（物体所受的引力）；日常语境的&quot;重量&quot;与物理定义不同 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-work" data-k="work 功 物理"><b>work</b><span>功</span></div>
 </div>
 <h3 data-cat="2">化学 <small style="font-weight:400;color:var(--ink3)">· 40</small></h3>
 <div class="terms">
-<div class="t hit" data-k="acid 酸 化学"><b>acid</b><span>酸</span></div>
-<div class="t hit" data-k="alkali / base base 碱；alkali 可溶性碱 化学"><b>alkali / base</b><span>base 碱；alkali 可溶性碱 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="atom 原子 化学"><b>atom</b><span>原子</span></div>
-<div class="t hit" data-k="atomic number 原子序数 化学"><b>atomic number</b><span>原子序数</span></div>
-<div class="t hit" data-k="bond 化学键 化学"><b>bond</b><span>化学键</span></div>
-<div class="t hit" data-k="catalyst 催化剂 化学"><b>catalyst</b><span>催化剂</span></div>
-<div class="t hit" data-k="compound 化合物 化学"><b>compound <a class="gl" href="#g-mixture-compound" title="易混辨析">↗</a></b><span>化合物 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="concentration 浓度 化学"><b>concentration</b><span>浓度</span></div>
-<div class="t hit" data-k="covalent bond 共价键 化学"><b>covalent bond</b><span>共价键</span></div>
-<div class="t hit" data-k="decomposition 分解反应 化学"><b>decomposition</b><span>分解反应</span></div>
-<div class="t hit" data-k="dilute 稀释（v.）；稀的／稀释的（adj.） 化学"><b>dilute</b><span>稀释（v.）；稀的／稀释的（adj.）</span></div>
-<div class="t hit" data-k="electrolysis 电解 化学"><b>electrolysis</b><span>电解</span></div>
-<div class="t hit" data-k="electron 电子 化学"><b>electron</b><span>电子</span></div>
-<div class="t hit" data-k="element 元素 化学"><b>element</b><span>元素</span></div>
-<div class="t hit" data-k="endothermic 吸热的 化学"><b>endothermic</b><span>吸热的</span></div>
-<div class="t hit" data-k="exothermic 放热的 化学"><b>exothermic</b><span>放热的</span></div>
-<div class="t hit" data-k="formula 化学式 化学"><b>formula</b><span>化学式</span></div>
-<div class="t hit" data-k="ion 离子 化学"><b>ion</b><span>离子</span></div>
-<div class="t hit" data-k="ionic bond 离子键 化学"><b>ionic bond</b><span>离子键</span></div>
-<div class="t hit" data-k="isotope 同位素 化学"><b>isotope</b><span>同位素</span></div>
-<div class="t hit" data-k="mass number 质量数 化学"><b>mass number</b><span>质量数</span></div>
-<div class="t hit" data-k="mixture 混合物 化学"><b>mixture <a class="gl" href="#g-mixture-compound" title="易混辨析">↗</a></b><span>混合物 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="mole 摩尔（物质的量的单位） 化学"><b>mole</b><span>摩尔（物质的量的单位）</span></div>
-<div class="t hit" data-k="molecule 分子 化学"><b>molecule</b><span>分子</span></div>
-<div class="t hit" data-k="neutralisation 中和 化学"><b>neutralisation</b><span>中和</span></div>
-<div class="t hit" data-k="oxidation 氧化 化学"><b>oxidation</b><span>氧化</span></div>
-<div class="t hit" data-k="periodic table 元素周期表 化学"><b>periodic table</b><span>元素周期表</span></div>
-<div class="t hit" data-k="ph 酸碱度 化学"><b>pH</b><span>酸碱度</span></div>
-<div class="t hit" data-k="precipitate 沉淀 化学"><b>precipitate</b><span>沉淀</span></div>
-<div class="t hit" data-k="product 生成物 化学"><b>product</b><span>生成物</span></div>
-<div class="t hit" data-k="reactant 反应物 化学"><b>reactant</b><span>反应物</span></div>
-<div class="t hit" data-k="reduction 还原 化学"><b>reduction</b><span>还原</span></div>
-<div class="t hit" data-k="relative atomic mass 相对原子质量 化学"><b>relative atomic mass</b><span>相对原子质量</span></div>
-<div class="t hit" data-k="salt 盐 化学"><b>salt</b><span>盐</span></div>
-<div class="t hit" data-k="solute 溶质 化学"><b>solute <a class="gl" href="#g-solute-solvent-solution" title="易混辨析">↗</a></b><span>溶质 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="solution 溶液 化学"><b>solution <a class="gl" href="#g-solute-solvent-solution" title="易混辨析">↗</a></b><span>溶液 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="solvent 溶剂 化学"><b>solvent <a class="gl" href="#g-solute-solvent-solution" title="易混辨析">↗</a></b><span>溶剂 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="soluble 可溶的 化学"><b>soluble</b><span>可溶的</span></div>
-<div class="t hit" data-k="synthesis 合成 化学"><b>synthesis</b><span>合成</span></div>
-<div class="t hit" data-k="yield 产物／产量（依语境）；percentage yield＝百分产率 化学"><b>yield</b><span>产物／产量（依语境）；percentage yield＝百分产率</span></div>
+<div class="t hit" id="t-acid" data-k="acid 酸 化学"><b>acid</b><span>酸</span></div>
+<div class="t hit" id="t-alkali-base" data-k="alkali / base base 碱；alkali 可溶性碱 化学"><b>alkali / base</b><span>base 碱；alkali 可溶性碱 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-atom" data-k="atom 原子 化学"><b>atom</b><span>原子</span></div>
+<div class="t hit" id="t-atomic-number" data-k="atomic number 原子序数 化学"><b>atomic number</b><span>原子序数</span></div>
+<div class="t hit" id="t-bond" data-k="bond 化学键 化学"><b>bond</b><span>化学键</span></div>
+<div class="t hit" id="t-catalyst" data-k="catalyst 催化剂 化学"><b>catalyst</b><span>催化剂</span></div>
+<div class="t hit" id="t-compound" data-k="compound 化合物 化学"><b>compound <a class="gl" href="#g-mixture-compound" title="易混辨析">↗</a></b><span>化合物 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-concentration" data-k="concentration 浓度 化学"><b>concentration</b><span>浓度</span></div>
+<div class="t hit" id="t-covalent-bond" data-k="covalent bond 共价键 化学"><b>covalent bond</b><span>共价键</span></div>
+<div class="t hit" id="t-decomposition" data-k="decomposition 分解反应 化学"><b>decomposition</b><span>分解反应</span></div>
+<div class="t hit" id="t-dilute" data-k="dilute 稀释（v.）；稀的／稀释的（adj.） 化学"><b>dilute</b><span>稀释（v.）；稀的／稀释的（adj.）</span></div>
+<div class="t hit" id="t-electrolysis" data-k="electrolysis 电解 化学"><b>electrolysis</b><span>电解</span></div>
+<div class="t hit" id="t-electron" data-k="electron 电子 化学"><b>electron</b><span>电子</span></div>
+<div class="t hit" id="t-element" data-k="element 元素 化学"><b>element</b><span>元素</span></div>
+<div class="t hit" id="t-endothermic" data-k="endothermic 吸热的 化学"><b>endothermic</b><span>吸热的</span></div>
+<div class="t hit" id="t-exothermic" data-k="exothermic 放热的 化学"><b>exothermic</b><span>放热的</span></div>
+<div class="t hit" id="t-formula" data-k="formula 化学式 化学"><b>formula</b><span>化学式</span></div>
+<div class="t hit" id="t-ion" data-k="ion 离子 化学"><b>ion</b><span>离子</span></div>
+<div class="t hit" id="t-ionic-bond" data-k="ionic bond 离子键 化学"><b>ionic bond</b><span>离子键</span></div>
+<div class="t hit" id="t-isotope" data-k="isotope 同位素 化学"><b>isotope</b><span>同位素</span></div>
+<div class="t hit" id="t-mass-number" data-k="mass number 质量数 化学"><b>mass number</b><span>质量数</span></div>
+<div class="t hit" id="t-mixture" data-k="mixture 混合物 化学"><b>mixture <a class="gl" href="#g-mixture-compound" title="易混辨析">↗</a></b><span>混合物 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-mole" data-k="mole 摩尔（物质的量的单位） 化学"><b>mole</b><span>摩尔（物质的量的单位）</span></div>
+<div class="t hit" id="t-molecule" data-k="molecule 分子 化学"><b>molecule</b><span>分子</span></div>
+<div class="t hit" id="t-neutralisation" data-k="neutralisation 中和 化学"><b>neutralisation</b><span>中和</span></div>
+<div class="t hit" id="t-oxidation" data-k="oxidation 氧化 化学"><b>oxidation</b><span>氧化</span></div>
+<div class="t hit" id="t-periodic-table" data-k="periodic table 元素周期表 化学"><b>periodic table</b><span>元素周期表</span></div>
+<div class="t hit" id="t-ph" data-k="ph 酸碱度 化学"><b>pH</b><span>酸碱度</span></div>
+<div class="t hit" id="t-precipitate" data-k="precipitate 沉淀 化学"><b>precipitate</b><span>沉淀</span></div>
+<div class="t hit" id="t-product" data-k="product 生成物 化学"><b>product</b><span>生成物</span></div>
+<div class="t hit" id="t-reactant" data-k="reactant 反应物 化学"><b>reactant</b><span>反应物</span></div>
+<div class="t hit" id="t-reduction" data-k="reduction 还原 化学"><b>reduction</b><span>还原</span></div>
+<div class="t hit" id="t-relative-atomic-mass" data-k="relative atomic mass 相对原子质量 化学"><b>relative atomic mass</b><span>相对原子质量</span></div>
+<div class="t hit" id="t-salt" data-k="salt 盐 化学"><b>salt</b><span>盐</span></div>
+<div class="t hit" id="t-solute" data-k="solute 溶质 化学"><b>solute <a class="gl" href="#g-solute-solvent-solution" title="易混辨析">↗</a></b><span>溶质 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-solution" data-k="solution 溶液 化学"><b>solution <a class="gl" href="#g-solute-solvent-solution" title="易混辨析">↗</a></b><span>溶液 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-solvent" data-k="solvent 溶剂 化学"><b>solvent <a class="gl" href="#g-solute-solvent-solution" title="易混辨析">↗</a></b><span>溶剂 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-soluble" data-k="soluble 可溶的 化学"><b>soluble</b><span>可溶的</span></div>
+<div class="t hit" id="t-synthesis" data-k="synthesis 合成 化学"><b>synthesis</b><span>合成</span></div>
+<div class="t hit" id="t-yield" data-k="yield 产物／产量（依语境）；percentage yield＝百分产率 化学"><b>yield</b><span>产物／产量（依语境）；percentage yield＝百分产率</span></div>
 </div>
 <h3 data-cat="3">生物 <small style="font-weight:400;color:var(--ink3)">· 40</small></h3>
 <div class="terms">
-<div class="t hit" data-k="absorption 吸收 生物"><b>absorption</b><span>吸收 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="active transport 主动运输 生物"><b>active transport</b><span>主动运输</span></div>
-<div class="t hit" data-k="aerobic 有氧的 生物"><b>aerobic</b><span>有氧的</span></div>
-<div class="t hit" data-k="allele 等位基因 生物"><b>allele <a class="gl" href="#g-gene-locus-allele" title="易混辨析">↗</a></b><span>等位基因 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="anaerobic 无氧的 生物"><b>anaerobic</b><span>无氧的</span></div>
-<div class="t hit" data-k="cell membrane 细胞膜 生物"><b>cell membrane</b><span>细胞膜</span></div>
-<div class="t hit" data-k="chloroplast 叶绿体 生物"><b>chloroplast</b><span>叶绿体</span></div>
-<div class="t hit" data-k="chromosome 染色体 生物"><b>chromosome</b><span>染色体</span></div>
-<div class="t hit" data-k="cytoplasm 细胞质 生物"><b>cytoplasm</b><span>细胞质</span></div>
-<div class="t hit" data-k="decomposer 分解者 生物"><b>decomposer</b><span>分解者</span></div>
-<div class="t hit" data-k="diffusion 扩散（粒子净移动） 生物"><b>diffusion <a class="gl" href="#g-diffusion-osmosis" title="易混辨析">↗</a></b><span>扩散（粒子净移动） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="dna 脱氧核糖核酸 生物"><b>DNA</b><span>脱氧核糖核酸</span></div>
-<div class="t hit" data-k="dominant 显性的 生物"><b>dominant</b><span>显性的</span></div>
-<div class="t hit" data-k="ecosystem 生态系统 生物"><b>ecosystem</b><span>生态系统</span></div>
-<div class="t hit" data-k="enzyme 酶 生物"><b>enzyme</b><span>酶</span></div>
-<div class="t hit" data-k="gene 基因 生物"><b>gene <a class="gl" href="#g-gene-locus-allele" title="易混辨析">↗</a></b><span>基因 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="genotype 基因型 生物"><b>genotype</b><span>基因型</span></div>
-<div class="t hit" data-k="homeostasis 稳态 生物"><b>homeostasis</b><span>稳态</span></div>
-<div class="t hit" data-k="hormone 激素 生物"><b>hormone</b><span>激素</span></div>
-<div class="t hit" data-k="immunity 免疫（能力／状态） 生物"><b>immunity</b><span>免疫（能力／状态）</span></div>
-<div class="t hit" data-k="meiosis 减数分裂 生物"><b>meiosis <a class="gl" href="#g-mitosis-meiosis" title="易混辨析">↗</a></b><span>减数分裂 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="mitochondrion 线粒体（复数 mitochondria） 生物"><b>mitochondrion</b><span>线粒体（复数 mitochondria）</span></div>
-<div class="t hit" data-k="mitosis 有丝分裂 生物"><b>mitosis <a class="gl" href="#g-mitosis-meiosis" title="易混辨析">↗</a></b><span>有丝分裂 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="nucleus 细胞核（复数 nuclei） 生物"><b>nucleus <a class="gl" href="#g-poly-nucleus" title="易混辨析">↗</a></b><span>细胞核（复数 nuclei） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="organ 器官 生物"><b>organ</b><span>器官</span></div>
-<div class="t hit" data-k="organelle 细胞器 生物"><b>organelle</b><span>细胞器</span></div>
-<div class="t hit" data-k="osmoregulation 渗透调节 生物"><b>osmoregulation</b><span>渗透调节</span></div>
-<div class="t hit" data-k="osmosis 渗透作用（特指水经部分透性膜的净移动） 生物"><b>osmosis <a class="gl" href="#g-diffusion-osmosis" title="易混辨析">↗</a></b><span>渗透作用（特指水经部分透性膜的净移动） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="phenotype 表现型 生物"><b>phenotype</b><span>表现型</span></div>
-<div class="t hit" data-k="photosynthesis 光合作用 生物"><b>photosynthesis</b><span>光合作用</span></div>
-<div class="t hit" data-k="producer 生产者 生物"><b>producer</b><span>生产者</span></div>
-<div class="t hit" data-k="consumer 消费者 生物"><b>consumer</b><span>消费者</span></div>
-<div class="t hit" data-k="protein 蛋白质 生物"><b>protein</b><span>蛋白质</span></div>
-<div class="t hit" data-k="recessive 隐性的 生物"><b>recessive</b><span>隐性的</span></div>
-<div class="t hit" data-k="respiration 呼吸作用 生物"><b>respiration <a class="gl" href="#g-respiration-breathing" title="易混辨析">↗</a></b><span>呼吸作用 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
-<div class="t hit" data-k="substrate 底物 生物"><b>substrate</b><span>底物</span></div>
-<div class="t hit" data-k="tissue 组织 生物"><b>tissue</b><span>组织</span></div>
-<div class="t hit" data-k="transport 运输 生物"><b>transport</b><span>运输</span></div>
-<div class="t hit" data-k="variation 变异 生物"><b>variation</b><span>变异</span></div>
-<div class="t hit" data-k="selective breeding 选择性育种 生物"><b>selective breeding</b><span>选择性育种</span></div>
+<div class="t hit" id="t-absorption" data-k="absorption 吸收 生物"><b>absorption</b><span>吸收 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-active-transport" data-k="active transport 主动运输 生物"><b>active transport</b><span>主动运输</span></div>
+<div class="t hit" id="t-aerobic" data-k="aerobic 有氧的 生物"><b>aerobic</b><span>有氧的</span></div>
+<div class="t hit" id="t-allele" data-k="allele 等位基因 生物"><b>allele <a class="gl" href="#g-gene-locus-allele" title="易混辨析">↗</a></b><span>等位基因 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-anaerobic" data-k="anaerobic 无氧的 生物"><b>anaerobic</b><span>无氧的</span></div>
+<div class="t hit" id="t-cell-membrane" data-k="cell membrane 细胞膜 生物"><b>cell membrane</b><span>细胞膜</span></div>
+<div class="t hit" id="t-chloroplast" data-k="chloroplast 叶绿体 生物"><b>chloroplast</b><span>叶绿体</span></div>
+<div class="t hit" id="t-chromosome" data-k="chromosome 染色体 生物"><b>chromosome</b><span>染色体</span></div>
+<div class="t hit" id="t-cytoplasm" data-k="cytoplasm 细胞质 生物"><b>cytoplasm</b><span>细胞质</span></div>
+<div class="t hit" id="t-decomposer" data-k="decomposer 分解者 生物"><b>decomposer</b><span>分解者</span></div>
+<div class="t hit" id="t-diffusion" data-k="diffusion 扩散（粒子净移动） 生物"><b>diffusion <a class="gl" href="#g-diffusion-osmosis" title="易混辨析">↗</a></b><span>扩散（粒子净移动） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-dna" data-k="dna 脱氧核糖核酸 生物"><b>DNA</b><span>脱氧核糖核酸</span></div>
+<div class="t hit" id="t-dominant" data-k="dominant 显性的 生物"><b>dominant</b><span>显性的</span></div>
+<div class="t hit" id="t-ecosystem" data-k="ecosystem 生态系统 生物"><b>ecosystem</b><span>生态系统</span></div>
+<div class="t hit" id="t-enzyme" data-k="enzyme 酶 生物"><b>enzyme</b><span>酶</span></div>
+<div class="t hit" id="t-gene" data-k="gene 基因 生物"><b>gene <a class="gl" href="#g-gene-locus-allele" title="易混辨析">↗</a></b><span>基因 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-genotype" data-k="genotype 基因型 生物"><b>genotype</b><span>基因型</span></div>
+<div class="t hit" id="t-homeostasis" data-k="homeostasis 稳态 生物"><b>homeostasis</b><span>稳态</span></div>
+<div class="t hit" id="t-hormone" data-k="hormone 激素 生物"><b>hormone</b><span>激素</span></div>
+<div class="t hit" id="t-immunity" data-k="immunity 免疫（能力／状态） 生物"><b>immunity</b><span>免疫（能力／状态）</span></div>
+<div class="t hit" id="t-meiosis" data-k="meiosis 减数分裂 生物"><b>meiosis <a class="gl" href="#g-mitosis-meiosis" title="易混辨析">↗</a></b><span>减数分裂 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-mitochondrion" data-k="mitochondrion 线粒体（复数 mitochondria） 生物"><b>mitochondrion</b><span>线粒体（复数 mitochondria）</span></div>
+<div class="t hit" id="t-mitosis" data-k="mitosis 有丝分裂 生物"><b>mitosis <a class="gl" href="#g-mitosis-meiosis" title="易混辨析">↗</a></b><span>有丝分裂 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-nucleus" data-k="nucleus 细胞核（复数 nuclei） 生物"><b>nucleus <a class="gl" href="#g-poly-nucleus" title="易混辨析">↗</a></b><span>细胞核（复数 nuclei） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-organ" data-k="organ 器官 生物"><b>organ</b><span>器官</span></div>
+<div class="t hit" id="t-organelle" data-k="organelle 细胞器 生物"><b>organelle</b><span>细胞器</span></div>
+<div class="t hit" id="t-osmoregulation" data-k="osmoregulation 渗透调节 生物"><b>osmoregulation</b><span>渗透调节</span></div>
+<div class="t hit" id="t-osmosis" data-k="osmosis 渗透作用（特指水经部分透性膜的净移动） 生物"><b>osmosis <a class="gl" href="#g-diffusion-osmosis" title="易混辨析">↗</a></b><span>渗透作用（特指水经部分透性膜的净移动） <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-phenotype" data-k="phenotype 表现型 生物"><b>phenotype</b><span>表现型</span></div>
+<div class="t hit" id="t-photosynthesis" data-k="photosynthesis 光合作用 生物"><b>photosynthesis</b><span>光合作用</span></div>
+<div class="t hit" id="t-producer" data-k="producer 生产者 生物"><b>producer</b><span>生产者</span></div>
+<div class="t hit" id="t-consumer" data-k="consumer 消费者 生物"><b>consumer</b><span>消费者</span></div>
+<div class="t hit" id="t-protein" data-k="protein 蛋白质 生物"><b>protein</b><span>蛋白质</span></div>
+<div class="t hit" id="t-recessive" data-k="recessive 隐性的 生物"><b>recessive</b><span>隐性的</span></div>
+<div class="t hit" id="t-respiration" data-k="respiration 呼吸作用 生物"><b>respiration <a class="gl" href="#g-respiration-breathing" title="易混辨析">↗</a></b><span>呼吸作用 <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">知识</a></span></div>
+<div class="t hit" id="t-substrate" data-k="substrate 底物 生物"><b>substrate</b><span>底物</span></div>
+<div class="t hit" id="t-tissue" data-k="tissue 组织 生物"><b>tissue</b><span>组织</span></div>
+<div class="t hit" id="t-transport" data-k="transport 运输 生物"><b>transport</b><span>运输</span></div>
+<div class="t hit" id="t-variation" data-k="variation 变异 生物"><b>variation</b><span>变异</span></div>
+<div class="t hit" id="t-selective-breeding" data-k="selective breeding 选择性育种 生物"><b>selective breeding</b><span>选择性育种</span></div>
 </div>
 <h3 data-cat="4">仪器与技术 <small style="font-weight:400;color:var(--ink3)">· 20</small></h3>
 <div class="terms">
-<div class="t hit" data-k="ammeter 电流表 仪器与技术"><b>ammeter</b><span>电流表</span></div>
-<div class="t hit" data-k="balance 天平 仪器与技术"><b>balance</b><span>天平</span></div>
-<div class="t hit" data-k="beaker 烧杯 仪器与技术"><b>beaker</b><span>烧杯</span></div>
-<div class="t hit" data-k="bunsen burner 本生灯 仪器与技术"><b>Bunsen burner</b><span>本生灯</span></div>
-<div class="t hit" data-k="burette 滴定管 仪器与技术"><b>burette</b><span>滴定管</span></div>
-<div class="t hit" data-k="clamp stand 铁架台 仪器与技术"><b>clamp stand</b><span>铁架台</span></div>
-<div class="t hit" data-k="conical flask 锥形瓶 仪器与技术"><b>conical flask</b><span>锥形瓶</span></div>
-<div class="t hit" data-k="data logger 数据记录仪 仪器与技术"><b>data logger</b><span>数据记录仪</span></div>
-<div class="t hit" data-k="goggles 护目镜 仪器与技术"><b>goggles</b><span>护目镜</span></div>
-<div class="t hit" data-k="measuring cylinder 量筒 仪器与技术"><b>measuring cylinder</b><span>量筒</span></div>
-<div class="t hit" data-k="microscope 显微镜 仪器与技术"><b>microscope</b><span>显微镜</span></div>
-<div class="t hit" data-k="petri dish 培养皿 仪器与技术"><b>Petri dish</b><span>培养皿</span></div>
-<div class="t hit" data-k="pipette 移液管 仪器与技术"><b>pipette</b><span>移液管</span></div>
-<div class="t hit" data-k="power supply 电源 仪器与技术"><b>power supply</b><span>电源</span></div>
-<div class="t hit" data-k="ruler 刻度尺 仪器与技术"><b>ruler</b><span>刻度尺</span></div>
-<div class="t hit" data-k="stopwatch 秒表 仪器与技术"><b>stopwatch</b><span>秒表</span></div>
-<div class="t hit" data-k="test tube 试管 仪器与技术"><b>test tube</b><span>试管</span></div>
-<div class="t hit" data-k="thermometer 温度计 仪器与技术"><b>thermometer</b><span>温度计</span></div>
-<div class="t hit" data-k="tripod 三脚架 仪器与技术"><b>tripod</b><span>三脚架</span></div>
-<div class="t hit" data-k="voltmeter 电压表 仪器与技术"><b>voltmeter</b><span>电压表</span></div>
+<div class="t hit" id="t-ammeter" data-k="ammeter 电流表 仪器与技术"><b>ammeter</b><span>电流表</span></div>
+<div class="t hit" id="t-balance" data-k="balance 天平 仪器与技术"><b>balance</b><span>天平</span></div>
+<div class="t hit" id="t-beaker" data-k="beaker 烧杯 仪器与技术"><b>beaker</b><span>烧杯</span></div>
+<div class="t hit" id="t-bunsen-burner" data-k="bunsen burner 本生灯 仪器与技术"><b>Bunsen burner</b><span>本生灯</span></div>
+<div class="t hit" id="t-burette" data-k="burette 滴定管 仪器与技术"><b>burette</b><span>滴定管</span></div>
+<div class="t hit" id="t-clamp-stand" data-k="clamp stand 铁架台 仪器与技术"><b>clamp stand</b><span>铁架台</span></div>
+<div class="t hit" id="t-conical-flask" data-k="conical flask 锥形瓶 仪器与技术"><b>conical flask</b><span>锥形瓶</span></div>
+<div class="t hit" id="t-data-logger" data-k="data logger 数据记录仪 仪器与技术"><b>data logger</b><span>数据记录仪</span></div>
+<div class="t hit" id="t-goggles" data-k="goggles 护目镜 仪器与技术"><b>goggles</b><span>护目镜</span></div>
+<div class="t hit" id="t-measuring-cylinder" data-k="measuring cylinder 量筒 仪器与技术"><b>measuring cylinder</b><span>量筒</span></div>
+<div class="t hit" id="t-microscope" data-k="microscope 显微镜 仪器与技术"><b>microscope</b><span>显微镜</span></div>
+<div class="t hit" id="t-petri-dish" data-k="petri dish 培养皿 仪器与技术"><b>Petri dish</b><span>培养皿</span></div>
+<div class="t hit" id="t-pipette" data-k="pipette 移液管 仪器与技术"><b>pipette</b><span>移液管</span></div>
+<div class="t hit" id="t-power-supply" data-k="power supply 电源 仪器与技术"><b>power supply</b><span>电源</span></div>
+<div class="t hit" id="t-ruler" data-k="ruler 刻度尺 仪器与技术"><b>ruler</b><span>刻度尺</span></div>
+<div class="t hit" id="t-stopwatch" data-k="stopwatch 秒表 仪器与技术"><b>stopwatch</b><span>秒表</span></div>
+<div class="t hit" id="t-test-tube" data-k="test tube 试管 仪器与技术"><b>test tube</b><span>试管</span></div>
+<div class="t hit" id="t-thermometer" data-k="thermometer 温度计 仪器与技术"><b>thermometer</b><span>温度计</span></div>
+<div class="t hit" id="t-tripod" data-k="tripod 三脚架 仪器与技术"><b>tripod</b><span>三脚架</span></div>
+<div class="t hit" id="t-voltmeter" data-k="voltmeter 电压表 仪器与技术"><b>voltmeter</b><span>电压表</span></div>
 </div>
 </section>
 <section id="s2"><h2><span class="num">02</span>易混辨析 <small style="font-size:13px;color:var(--ink3);font-weight:400">32 组 · 看区别，不看孤立单词</small></h2>
@@ -328,6 +338,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 mass 说成「物质的量」；或 weight 用 kg 作单位。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-heat-temperature" data-k="heat / temperature 热量是传递中的能量；温度是状态量，说的是冷热程度。 heat 热量 传递中的能量（j）——因温差而转移 temperature 温度 反映冷热程度；在理想气体等简化模型中与粒子平均平动动能成正比（k 或 °c） 把 heat 当状态量；把「温度与平均动能成正比」当成无条件的普遍定义。">
 <h4>heat / temperature</h4>
@@ -339,6 +350,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="pit"><b>常见错位：</b>把 heat 当状态量；把「温度与平均动能成正比」当成无条件的普遍定义。</div>
 <div class="eg">A higher temperature increases the average kinetic energy of the particles, so they move faster and diffuse more quickly.<i>— 范文 SE-BIO-009（单句库）</i></div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-speed-velocity" data-k="speed / velocity 速率是标量；速度有方向，是矢量。 speed 速率 标量，只有大小 velocity 速度 矢量，含方向 写 velocity 只给大小、丢掉方向。">
 <h4>speed / velocity</h4>
@@ -349,6 +361,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>写 velocity 只给大小、丢掉方向。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-distance-displacement" data-k="distance / displacement 路程是走过的总长；位移是起点到终点的直线。 distance 路程 路径的总长度（标量） displacement 位移 起点到终点的直线（矢量） 把 displacement 当作 distance 的同义词。">
 <h4>distance / displacement</h4>
@@ -359,6 +372,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 displacement 当作 distance 的同义词。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-accuracy-precision" data-k="accuracy / precision 准确靠真值；精密靠彼此一致——可以很精密却不准。 accuracy 准确度 与真值的接近程度 precision 精密度 多次读数彼此的一致程度 用「三次读数很接近」证明 accuracy。">
 <h4>accuracy / precision</h4>
@@ -370,6 +384,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="pit"><b>常见错位：</b>用「三次读数很接近」证明 accuracy。</div>
 <div class="eg">The three titres agree within 0.10 cm³, so the precision is good.<i>— 范文 §4.5 Level 3</i></div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-melt-dissolve" data-k="melt / dissolve 熔化是相变；溶解是分散进溶剂。 melt 熔化 固态→液态的相变，需要吸热 dissolve 溶解 溶质分散进溶剂形成溶液，不需要相变 把 dissolving 写成 melting。">
 <h4>melt / dissolve</h4>
@@ -380,6 +395,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 dissolving 写成 melting。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-absorb-adsorb" data-k="absorb / adsorb 吸收进内部；吸附停在表面。 absorb 吸收 进入内部 adsorb 吸附 停留在表面 把 adsorption 写成 absorption。">
 <h4>absorb / adsorb</h4>
@@ -390,6 +406,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 adsorption 写成 absorption。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-respiration-breathing" data-k="respiration / breathing 呼吸作用是细胞内的化学反应；呼吸是通气动作。 respiration 呼吸作用 细胞内的化学反应，释放能量 breathing 呼吸 通气动作 用 breathing 代替 respiration。">
 <h4>respiration / breathing</h4>
@@ -400,6 +417,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>用 breathing 代替 respiration。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-gene-locus-allele" data-k="gene / locus / allele 内容／位置／版本：gene 是序列，locus 是位置，allele 是它的不同版本。 gene 基因 染色体上具有特定功能的一段 dna 序列 locus 基因座 基因在染色体上的位置 allele 等位基因 同一基因座上某个基因的不同形式 说 gene 是位点（把内容说成地址）；或以为两个 allele 落在两个不同位点。">
 <h4>gene / locus / allele</h4>
@@ -412,6 +430,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="pit"><b>常见错位：</b>说 gene 是位点（把内容说成地址）；或以为两个 allele 落在两个不同位点。</div>
 <div class="eg">An allele is one of the different versions of the same gene found at that locus, so two alleles of the same gene occupy the same locus on homologous chromosomes.<i>— 范文 §4.1 Level 3</i></div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-solute-solvent-solution" data-k="solute / solvent / solution 被溶的／起溶的／两者形成的均一体系。 solute 溶质 被溶解的物质 solvent 溶剂 起溶解作用的物质 solution 溶液 溶质与溶剂形成的均一体系 把 solution 与 solvent 混用。">
 <h4>solute / solvent / solution</h4>
@@ -423,6 +442,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 solution 与 solvent 混用。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-mixture-compound" data-k="mixture / compound 混合物靠物理方法分开；化合物必须化学变化。 mixture 混合物 可用物理方法分离，成分比例不固定 compound 化合物 需化学变化才能分离，元素按固定比例结合 把 mixture 说成 compound。">
 <h4>mixture / compound</h4>
@@ -433,6 +453,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 mixture 说成 compound。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-mitosis-meiosis" data-k="mitosis / meiosis 数目变不变：有丝不变，减数减半；配子只是典型情境。 mitosis 有丝分裂 子细胞染色体数目与母细胞相同 meiosis 减数分裂 子细胞染色体数目减半；动物配子是典型情境，不是定义 把「有丝＝体细胞、减数＝配子」当成无条件定义。">
 <h4>mitosis / meiosis</h4>
@@ -443,6 +464,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把「有丝＝体细胞、减数＝配子」当成无条件定义。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-hypothesis-prediction-theory" data-k="hypothesis / prediction / theory 假设是可检验的陈述；预测是由假设推出的具体结果；理论是有大量证据支撑的解释框架。 hypothesis 假设 可检验的陈述 prediction 预测 由假设推出的具体结果 theory 理论 基于大量证据建立起来的科学解释框架——不等于「被反复验证的事实」 把 prediction 当 hypothesis；把 theory 说成「还没被证实的东西」。">
 <h4>hypothesis / prediction / theory</h4>
@@ -454,6 +476,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 prediction 当 hypothesis；把 theory 说成「还没被证实的东西」。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-observation-inference" data-k="observation / inference 观察是看到的；推断是由看到的推出来的。 observation 观察 感官或仪器所得 inference 推断 由观察推出的解释 把 inference 当成 observation 陈述。">
 <h4>observation / inference</h4>
@@ -464,6 +487,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 inference 当成 observation 陈述。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-renewable-sustainable" data-k="renewable / sustainable 可再生是能被自然补充；可持续范围更广，不等于「补得比用得慢」。 renewable 可再生 能被自然补充 sustainable 可持续 范围更广——资源利用、生态承载力、代际公平与社会经济条件；不能简化为「补充速度 ≥ 消耗速度」 把 sustainable 简化为 replenishment ≥ consumption。">
 <h4>renewable / sustainable</h4>
@@ -474,6 +498,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 sustainable 简化为 replenishment ≥ consumption。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-diffusion-osmosis" data-k="diffusion / osmosis 扩散是任意粒子的净移动；渗透特指水过部分透性膜的净移动。 diffusion 扩散 粒子由高浓度区向低浓度区的净移动，不限于水 osmosis 渗透 特指水经部分透性膜的净移动；扩散的一种特例 把 osmosis 当作 diffusion 的同义词。">
 <h4>diffusion / osmosis</h4>
@@ -484,6 +509,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 osmosis 当作 diffusion 的同义词。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-linear-proportional" data-k="linear / proportional linear 只看直不直；proportional 还要求过原点。 linear 线性 图线是直线（截距可以不为零） proportional 正比 过原点且比值恒定 看到直线就说 proportional；截距不为零时只能叫 linear。">
 <h4>linear / proportional</h4>
@@ -495,6 +521,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="pit"><b>常见错位：</b>看到直线就说 proportional；截距不为零时只能叫 linear。</div>
 <div class="eg">Because the mass obtained from F / a exceeds 0.50 kg by about 5 % at the smallest force, the data support an approximately linear relationship over this range, though not an exactly proportional one.<i>— 范文 ER-PHY-01</i></div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-egestion-excretion" data-k="egestion / excretion 排遗是没进去过；排泄是代谢之后出来。 egestion 排遗 未消化的食物残余经消化道排出，从未进入细胞代谢（如粪便） excretion 排泄 代谢废物排出体外（如 co₂、尿素）；尿液是排泄产物 把 faeces 写成 excreted（应为 egested as faeces）。">
 <h4>egestion / excretion</h4>
@@ -506,6 +533,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="pit"><b>常见错位：</b>把 faeces 写成 excreted（应为 egested as faeces）。</div>
 <div class="eg">The energy that is not transferred is lost mainly as heat released by respiration, and some energy leaves the food chain in undigested material egested as faeces.<i>— 范文 ER-BIO-01</i></div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-base" data-k="base 物理是底座，化学是碱，生物是碱基。 物理 底座、基点 化学 碱 生物 碱基（dna base）">
 <h4>base</h4>
@@ -516,6 +544,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物</b>碱基（DNA base）</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-cell" data-k="cell 物理是电池，化学是电解池，生物是细胞。 物理 电池 化学 电解池 生物 细胞 生物题里读成「电池」；化学题里读成「细胞」。">
 <h4>cell</h4>
@@ -527,6 +556,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>生物题里读成「电池」；化学题里读成「细胞」。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-nucleus" data-k="nucleus 物理与化学是原子核，生物是细胞核。 物理 原子核 化学 原子核 生物 细胞核">
 <h4>nucleus</h4>
@@ -537,6 +567,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物</b>细胞核</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-resistance" data-k="resistance 物理是电阻；生物是抗性。 物理 电阻 化学 — 生物 抗性；antibiotic resistance＝抗生素耐药性 把 antibiotic resistance 译成「抗生素电阻」。">
 <h4>resistance</h4>
@@ -548,6 +579,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 </div>
 <div class="pit"><b>常见错位：</b>把 antibiotic resistance 译成「抗生素电阻」。</div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-potential" data-k="potential 物理是电势；其他语境是潜力、势能。 物理 电势 化学 — 生物 / 其他 潜力、势能（potential energy）">
 <h4>potential</h4>
@@ -558,6 +590,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 其他</b>潜力、势能（potential energy）</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-medium" data-k="medium 物理与化学是介质，生物是培养基。 物理 介质 化学 介质 生物 培养基">
 <h4>medium</h4>
@@ -568,6 +601,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物</b>培养基</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-solution" data-k="solution 化学是溶液；物理与通用是解法、解决方案。 物理 解法 化学 溶液 生物 / 通用 解决方案">
 <h4>solution</h4>
@@ -578,6 +612,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 通用</b>解决方案</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-power" data-k="power 物理是功率；数学语境是乘方、幂——单独出现不必然是「幂」。 物理 功率 化学 — 数学 / 其他 乘方、幂、指数">
 <h4>power</h4>
@@ -588,6 +623,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>数学 / 其他</b>乘方、幂、指数</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-current" data-k="current 物理是电流；通用是「当前的」。 物理 电流 化学 — 生物 / 通用 当前的（current research）">
 <h4>current</h4>
@@ -598,6 +634,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 通用</b>当前的（current research）</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-field" data-k="field 物理是场；其他语境是野外。 物理 场 化学 — 生物 / 其他 野外（fieldwork）">
 <h4>field</h4>
@@ -608,6 +645,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 其他</b>野外（fieldwork）</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-charge" data-k="charge 物理与化学是电荷；通用是收费、指控。 物理 电荷 化学 电荷 生物 / 通用 收费、指控">
 <h4>charge</h4>
@@ -618,6 +656,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 通用</b>收费、指控</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-culture" data-k="culture 生物是培养物；通用是文化。 物理 — 化学 — 生物 / 通用 培养物 / 文化">
 <h4>culture</h4>
@@ -628,6 +667,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 通用</b>培养物 / 文化</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-matter" data-k="matter 物理与化学是物质；通用是事项、要紧。 物理 物质 化学 物质 生物 / 通用 事项、要紧">
 <h4>matter</h4>
@@ -638,6 +678,7 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 通用</b>事项、要紧</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 <article class="grp hit" id="g-poly-conductor" data-k="conductor 物理是导体；音乐语境是指挥。 物理 导体 化学 — 生物 / 其他 指挥（音乐）">
 <h4>conductor</h4>
@@ -648,132 +689,133 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="col"><b>生物 / 其他</b>指挥（音乐）</div>
 </div>
 <div class="src">来源：知识体系 2.6</div>
+
 </article>
 </section>
 <section id="s3"><h2><span class="num">03</span>常用科学英语表达 <small style="font-size:13px;color:var(--ink3);font-weight:400">30 条 · 写答案时直接调用</small></h2>
 <p class="sec-lead">按功能分组。例句除标注「教学例句」者外，均取自知识体系 4.10 的 42 句模板或范文例句；<b>___</b> 是空格，答题时换成自己的内容。</p>
 <h3>比例与关系</h3>
 <table><thead><tr><th style="width:26%%">表达</th><th style="width:18%%">中文用途</th><th>例句</th></tr></thead><tbody>
-<tr class="hit" data-k="be directly proportional to 与……成正比（过原点） for an ohmic resistor at constant temperature, the current is directly proportional to the potential difference across it. 对于温度保持恒定的欧姆电阻，电流与其两端的电势差成正比。 比例与关系"><td class="en">be directly proportional to</td><td class="zh">与……成正比（过原点）</td><td class="eg">For an ohmic resistor at constant temperature, the current is directly proportional to the potential difference across it.<span class="zh-eg">对于温度保持恒定的欧姆电阻，电流与其两端的电势差成正比。</span><i>范文 SE-PHY-008 · <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">相关知识</a></i></td></tr>
-<tr class="hit" data-k="be inversely proportional to 与……成反比 the mean time decreases from 12.4 s to 6.1 s as the concentration doubles, which is consistent with an inversely proportional relationship.  比例与关系"><td class="en">be inversely proportional to</td><td class="zh">与……成反比</td><td class="eg">The mean time decreases from 12.4 s to 6.1 s as the concentration doubles, which is consistent with an inversely proportional relationship.<i>范文 SE-GEN-021</i></td></tr>
-<tr class="hit" data-k="increase with 随……增大而增大 the data support the hypothesis that the rate increases with temperature, since all three trials show the same trend.  比例与关系"><td class="en">increase with</td><td class="zh">随……增大而增大</td><td class="eg">The data support the hypothesis that the rate increases with temperature, since all three trials show the same trend.<i>范文 SE-GEN-025</i></td></tr>
-<tr class="hit" data-k="increase approximately linearly with 随……近似线性增加 …acceleration increases approximately linearly with the applied force.  比例与关系"><td class="en">increase approximately linearly with</td><td class="zh">随……近似线性增加</td><td class="eg">…acceleration increases approximately linearly with the applied force.<i>范文 ER-PHY-01 · <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">相关知识</a></i></td></tr>
-<tr class="hit" data-k="be consistent with 与……一致（比 prove 留有余地） this result is consistent with ___, but does not establish ___.  比例与关系"><td class="en">be consistent with</td><td class="zh">与……一致（比 prove 留有余地）</td><td class="eg">This result is consistent with ___, but does not establish ___.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-4" title="查看相关知识：知识体系 5.4">相关知识</a></i></td></tr>
-<tr class="hit" data-k="deviate from 偏离 the result deviates from the trend by ___, which is outside the estimated uncertainty.  比例与关系"><td class="en">deviate from</td><td class="zh">偏离</td><td class="eg">The result deviates from the trend by ___, which is outside the estimated uncertainty.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-be-directly-proportional-to" data-k="be directly proportional to 与……成正比（过原点） for an ohmic resistor at constant temperature, the current is directly proportional to the potential difference across it. 对于温度保持恒定的欧姆电阻，电流与其两端的电势差成正比。 比例与关系"><td class="en">be directly proportional to</td><td class="zh">与……成正比（过原点）</td><td class="eg">For an ohmic resistor at constant temperature, the current is directly proportional to the potential difference across it.<span class="zh-eg">对于温度保持恒定的欧姆电阻，电流与其两端的电势差成正比。</span><i>范文 SE-PHY-008 · <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">相关知识</a></i></td></tr>
+<tr class="hit" id="e-be-inversely-proportional-to" data-k="be inversely proportional to 与……成反比 the mean time decreases from 12.4 s to 6.1 s as the concentration doubles, which is consistent with an inversely proportional relationship.  比例与关系"><td class="en">be inversely proportional to</td><td class="zh">与……成反比</td><td class="eg">The mean time decreases from 12.4 s to 6.1 s as the concentration doubles, which is consistent with an inversely proportional relationship.<i>范文 SE-GEN-021</i></td></tr>
+<tr class="hit" id="e-increase-with" data-k="increase with 随……增大而增大 the data support the hypothesis that the rate increases with temperature, since all three trials show the same trend.  比例与关系"><td class="en">increase with</td><td class="zh">随……增大而增大</td><td class="eg">The data support the hypothesis that the rate increases with temperature, since all three trials show the same trend.<i>范文 SE-GEN-025</i></td></tr>
+<tr class="hit" id="e-increase-approximately-linearly-with" data-k="increase approximately linearly with 随……近似线性增加 …acceleration increases approximately linearly with the applied force.  比例与关系"><td class="en">increase approximately linearly with</td><td class="zh">随……近似线性增加</td><td class="eg">…acceleration increases approximately linearly with the applied force.<i>范文 ER-PHY-01 · <a class="kn" href="knowledge.html#s2-6" title="查看相关知识：知识体系 2.6">相关知识</a></i></td></tr>
+<tr class="hit" id="e-be-consistent-with" data-k="be consistent with 与……一致（比 prove 留有余地） this result is consistent with ___, but does not establish ___.  比例与关系"><td class="en">be consistent with</td><td class="zh">与……一致（比 prove 留有余地）</td><td class="eg">This result is consistent with ___, but does not establish ___.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-4" title="查看相关知识：知识体系 5.4">相关知识</a></i></td></tr>
+<tr class="hit" id="e-deviate-from" data-k="deviate from 偏离 the result deviates from the trend by ___, which is outside the estimated uncertainty.  比例与关系"><td class="en">deviate from</td><td class="zh">偏离</td><td class="eg">The result deviates from the trend by ___, which is outside the estimated uncertainty.<i>知识体系 4.10</i></td></tr>
 </tbody></table>
 <h3>因果</h3>
 <table><thead><tr><th style="width:26%%">表达</th><th style="width:18%%">中文用途</th><th>例句</th></tr></thead><tbody>
-<tr class="hit" data-k="because 因为（在句法上标出原因） this is because ___.  因果"><td class="en">because</td><td class="zh">因为（在句法上标出原因）</td><td class="eg">This is because ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="so / therefore 所以（标出结果） as temperature rose, lattice ions vibrated more strongly, so conduction electrons were scattered more frequently, which raised the resistance.  因果"><td class="en">so / therefore</td><td class="zh">所以（标出结果）</td><td class="eg">As temperature rose, lattice ions vibrated more strongly, so conduction electrons were scattered more frequently, which raised the resistance.<i>标准_v2 2.2</i></td></tr>
-<tr class="hit" data-k="lead to / resulting in 导致／从而 a higher concentration means more particles per unit volume, which leads to more frequent collisions and therefore a faster reaction.  因果"><td class="en">lead to / resulting in</td><td class="zh">导致／从而</td><td class="eg">A higher concentration means more particles per unit volume, which leads to more frequent collisions and therefore a faster reaction.<i>范文 SE-CHE-010</i></td></tr>
-<tr class="hit" data-k="occur as a result of 由……引起 this occurs as a result of ___.  因果"><td class="en">occur as a result of</td><td class="zh">由……引起</td><td class="eg">This occurs as a result of ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="be explained by 可由……解释 this can be explained by ___.  因果"><td class="en">be explained by</td><td class="zh">可由……解释</td><td class="eg">This can be explained by ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-because" data-k="because 因为（在句法上标出原因） this is because ___.  因果"><td class="en">because</td><td class="zh">因为（在句法上标出原因）</td><td class="eg">This is because ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-so-therefore" data-k="so / therefore 所以（标出结果） as temperature rose, lattice ions vibrated more strongly, so conduction electrons were scattered more frequently, which raised the resistance.  因果"><td class="en">so / therefore</td><td class="zh">所以（标出结果）</td><td class="eg">As temperature rose, lattice ions vibrated more strongly, so conduction electrons were scattered more frequently, which raised the resistance.<i>标准_v2 2.2</i></td></tr>
+<tr class="hit" id="e-lead-to-resulting-in" data-k="lead to / resulting in 导致／从而 a higher concentration means more particles per unit volume, which leads to more frequent collisions and therefore a faster reaction.  因果"><td class="en">lead to / resulting in</td><td class="zh">导致／从而</td><td class="eg">A higher concentration means more particles per unit volume, which leads to more frequent collisions and therefore a faster reaction.<i>范文 SE-CHE-010</i></td></tr>
+<tr class="hit" id="e-occur-as-a-result-of" data-k="occur as a result of 由……引起 this occurs as a result of ___.  因果"><td class="en">occur as a result of</td><td class="zh">由……引起</td><td class="eg">This occurs as a result of ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-be-explained-by" data-k="be explained by 可由……解释 this can be explained by ___.  因果"><td class="en">be explained by</td><td class="zh">可由……解释</td><td class="eg">This can be explained by ___.<i>知识体系 4.10</i></td></tr>
 </tbody></table>
 <h3>证据强度</h3>
 <table><thead><tr><th style="width:26%%">表达</th><th style="width:18%%">中文用途</th><th>例句</th></tr></thead><tbody>
-<tr class="hit" data-k="the data support 数据支持（不是 prove） the data support the hypothesis that the rate increases with temperature.  证据强度"><td class="en">the data support</td><td class="zh">数据支持（不是 prove）</td><td class="eg">The data support the hypothesis that the rate increases with temperature.<i>范文 SE-GEN-025</i></td></tr>
-<tr class="hit" data-k="suggest 提示（比 indicate 更弱） this suggests that the enzyme is denatured above 50 °c, although the data do not show the shape of the curve.  证据强度"><td class="en">suggest</td><td class="zh">提示（比 indicate 更弱）</td><td class="eg">This suggests that the enzyme is denatured above 50 °C, although the data do not show the shape of the curve.<i>范文 SE-GEN-026</i></td></tr>
-<tr class="hit" data-k="indicate 表明 the fall above 40 °c indicates that the enzyme is denaturing, so fewer active sites are available for the substrate.  证据强度"><td class="en">indicate</td><td class="zh">表明</td><td class="eg">The fall above 40 °C indicates that the enzyme is denaturing, so fewer active sites are available for the substrate.<i>范文 SA-BIO-04</i></td></tr>
+<tr class="hit" id="e-the-data-support" data-k="the data support 数据支持（不是 prove） the data support the hypothesis that the rate increases with temperature.  证据强度"><td class="en">the data support</td><td class="zh">数据支持（不是 prove）</td><td class="eg">The data support the hypothesis that the rate increases with temperature.<i>范文 SE-GEN-025</i></td></tr>
+<tr class="hit" id="e-suggest" data-k="suggest 提示（比 indicate 更弱） this suggests that the enzyme is denatured above 50 °c, although the data do not show the shape of the curve.  证据强度"><td class="en">suggest</td><td class="zh">提示（比 indicate 更弱）</td><td class="eg">This suggests that the enzyme is denatured above 50 °C, although the data do not show the shape of the curve.<i>范文 SE-GEN-026</i></td></tr>
+<tr class="hit" id="e-indicate" data-k="indicate 表明 the fall above 40 °c indicates that the enzyme is denaturing, so fewer active sites are available for the substrate.  证据强度"><td class="en">indicate</td><td class="zh">表明</td><td class="eg">The fall above 40 °C indicates that the enzyme is denaturing, so fewer active sites are available for the substrate.<i>范文 SA-BIO-04</i></td></tr>
 </tbody></table>
 <h3>趋势与数据</h3>
 <table><thead><tr><th style="width:26%%">表达</th><th style="width:18%%">中文用途</th><th>例句</th></tr></thead><tbody>
-<tr class="hit" data-k="increase steadily 稳定上升 as ___ increased, ___ increased steadily.  趋势与数据"><td class="en">increase steadily</td><td class="zh">稳定上升</td><td class="eg">As ___ increased, ___ increased steadily.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="rise sharply between … and … 在……到……之间急剧上升 ___ rose sharply between ___ and ___.  趋势与数据"><td class="en">rise sharply between … and …</td><td class="zh">在……到……之间急剧上升</td><td class="eg">___ rose sharply between ___ and ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="reach a maximum at 在……处达到最大值 ___ reached a maximum at ___, after which it declined.  趋势与数据"><td class="en">reach a maximum at</td><td class="zh">在……处达到最大值</td><td class="eg">___ reached a maximum at ___, after which it declined.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="the trend flattens 趋势变平 beyond ___, the trend flattened.  趋势与数据"><td class="en">the trend flattens</td><td class="zh">趋势变平</td><td class="eg">Beyond ___, the trend flattened.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="show considerable scatter 离散明显 the data showed considerable scatter, particularly at ___.  趋势与数据"><td class="en">show considerable scatter</td><td class="zh">离散明显</td><td class="eg">The data showed considerable scatter, particularly at ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="the gradient of the line of best fit 最佳拟合线的斜率 the gradient of the line of best fit was ___.  趋势与数据"><td class="en">the gradient of the line of best fit</td><td class="zh">最佳拟合线的斜率</td><td class="eg">The gradient of the line of best fit was ___.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">相关知识</a></i></td></tr>
+<tr class="hit" id="e-increase-steadily" data-k="increase steadily 稳定上升 as ___ increased, ___ increased steadily.  趋势与数据"><td class="en">increase steadily</td><td class="zh">稳定上升</td><td class="eg">As ___ increased, ___ increased steadily.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-rise-sharply-between-and" data-k="rise sharply between … and … 在……到……之间急剧上升 ___ rose sharply between ___ and ___.  趋势与数据"><td class="en">rise sharply between … and …</td><td class="zh">在……到……之间急剧上升</td><td class="eg">___ rose sharply between ___ and ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-reach-a-maximum-at" data-k="reach a maximum at 在……处达到最大值 ___ reached a maximum at ___, after which it declined.  趋势与数据"><td class="en">reach a maximum at</td><td class="zh">在……处达到最大值</td><td class="eg">___ reached a maximum at ___, after which it declined.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-the-trend-flattens" data-k="the trend flattens 趋势变平 beyond ___, the trend flattened.  趋势与数据"><td class="en">the trend flattens</td><td class="zh">趋势变平</td><td class="eg">Beyond ___, the trend flattened.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-show-considerable-scatter" data-k="show considerable scatter 离散明显 the data showed considerable scatter, particularly at ___.  趋势与数据"><td class="en">show considerable scatter</td><td class="zh">离散明显</td><td class="eg">The data showed considerable scatter, particularly at ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-the-gradient-of-the-line-of-best-fit" data-k="the gradient of the line of best fit 最佳拟合线的斜率 the gradient of the line of best fit was ___.  趋势与数据"><td class="en">the gradient of the line of best fit</td><td class="zh">最佳拟合线的斜率</td><td class="eg">The gradient of the line of best fit was ___.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s4-6" title="查看相关知识：知识体系 4.6">相关知识</a></i></td></tr>
 </tbody></table>
 <h3>误差与限定</h3>
 <table><thead><tr><th style="width:26%%">表达</th><th style="width:18%%">中文用途</th><th>例句</th></tr></thead><tbody>
-<tr class="hit" data-k="within the range tested 在所测范围内 within the range tested, ___.  误差与限定"><td class="en">within the range tested</td><td class="zh">在所测范围内</td><td class="eg">Within the range tested, ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="apply only to 仅适用于 this conclusion applies only to ___.  误差与限定"><td class="en">apply only to</td><td class="zh">仅适用于</td><td class="eg">This conclusion applies only to ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="may not hold beyond 在……之外可能不成立 the relationship may not hold beyond ___.  误差与限定"><td class="en">may not hold beyond</td><td class="zh">在……之外可能不成立</td><td class="eg">The relationship may not hold beyond ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="affect … but not … 影响……但不影响…… this would affect ___ but not ___.  误差与限定"><td class="en">affect … but not …</td><td class="zh">影响……但不影响……</td><td class="eg">This would affect ___ but not ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="outside the estimated uncertainty 超出估计的不确定度 the result deviates from the trend by ___, which is outside the estimated uncertainty.  误差与限定"><td class="en">outside the estimated uncertainty</td><td class="zh">超出估计的不确定度</td><td class="eg">The result deviates from the trend by ___, which is outside the estimated uncertainty.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">相关知识</a></i></td></tr>
-<tr class="hit" data-k="account for 解释；占……比例 a constant friction force of 0.01 n accounts for all three rows.  误差与限定"><td class="en">account for</td><td class="zh">解释；占……比例</td><td class="eg">A constant friction force of 0.01 N accounts for all three rows.<i>范文 ER-PHY-01</i></td></tr>
+<tr class="hit" id="e-within-the-range-tested" data-k="within the range tested 在所测范围内 within the range tested, ___.  误差与限定"><td class="en">within the range tested</td><td class="zh">在所测范围内</td><td class="eg">Within the range tested, ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-apply-only-to" data-k="apply only to 仅适用于 this conclusion applies only to ___.  误差与限定"><td class="en">apply only to</td><td class="zh">仅适用于</td><td class="eg">This conclusion applies only to ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-may-not-hold-beyond" data-k="may not hold beyond 在……之外可能不成立 the relationship may not hold beyond ___.  误差与限定"><td class="en">may not hold beyond</td><td class="zh">在……之外可能不成立</td><td class="eg">The relationship may not hold beyond ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-affect-but-not" data-k="affect … but not … 影响……但不影响…… this would affect ___ but not ___.  误差与限定"><td class="en">affect … but not …</td><td class="zh">影响……但不影响……</td><td class="eg">This would affect ___ but not ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-outside-the-estimated-uncertainty" data-k="outside the estimated uncertainty 超出估计的不确定度 the result deviates from the trend by ___, which is outside the estimated uncertainty.  误差与限定"><td class="en">outside the estimated uncertainty</td><td class="zh">超出估计的不确定度</td><td class="eg">The result deviates from the trend by ___, which is outside the estimated uncertainty.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">相关知识</a></i></td></tr>
+<tr class="hit" id="e-account-for" data-k="account for 解释；占……比例 a constant friction force of 0.01 n accounts for all three rows.  误差与限定"><td class="en">account for</td><td class="zh">解释；占……比例</td><td class="eg">A constant friction force of 0.01 N accounts for all three rows.<i>范文 ER-PHY-01</i></td></tr>
 </tbody></table>
 <h3>方法与变量</h3>
 <table><thead><tr><th style="width:26%%">表达</th><th style="width:18%%">中文用途</th><th>例句</th></tr></thead><tbody>
-<tr class="hit" data-k="keep … constant 保持……不变 ___ was kept constant at ___ by ___.  方法与变量"><td class="en">keep … constant</td><td class="zh">保持……不变</td><td class="eg">___ was kept constant at ___ by ___.<i>知识体系 4.10</i></td></tr>
-<tr class="hit" data-k="measure with a resolution of 以……的分辨率测量 the independent variable was ___, measured with ___ to a resolution of ___.  方法与变量"><td class="en">measure with a resolution of</td><td class="zh">以……的分辨率测量</td><td class="eg">The independent variable was ___, measured with ___ to a resolution of ___.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">相关知识</a></i></td></tr>
-<tr class="hit" data-k="repeat … times and take the mean 重复……次并取平均 each condition was repeated ___ times, and the mean was used.  方法与变量"><td class="en">repeat … times and take the mean</td><td class="zh">重复……次并取平均</td><td class="eg">Each condition was repeated ___ times, and the mean was used.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">相关知识</a></i></td></tr>
-<tr class="hit" data-k="decrease at a constant rate 以恒定速率下降 the temperature decreased at a constant rate after the heater was switched off.  方法与变量"><td class="en">decrease at a constant rate</td><td class="zh">以恒定速率下降</td><td class="eg">The temperature decreased at a constant rate after the heater was switched off.<i>教学例句（通用学术表达；例句为本表编写）</i></td></tr>
+<tr class="hit" id="e-keep-constant" data-k="keep … constant 保持……不变 ___ was kept constant at ___ by ___.  方法与变量"><td class="en">keep … constant</td><td class="zh">保持……不变</td><td class="eg">___ was kept constant at ___ by ___.<i>知识体系 4.10</i></td></tr>
+<tr class="hit" id="e-measure-with-a-resolution-of" data-k="measure with a resolution of 以……的分辨率测量 the independent variable was ___, measured with ___ to a resolution of ___.  方法与变量"><td class="en">measure with a resolution of</td><td class="zh">以……的分辨率测量</td><td class="eg">The independent variable was ___, measured with ___ to a resolution of ___.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">相关知识</a></i></td></tr>
+<tr class="hit" id="e-repeat-times-and-take-the-mean" data-k="repeat … times and take the mean 重复……次并取平均 each condition was repeated ___ times, and the mean was used.  方法与变量"><td class="en">repeat … times and take the mean</td><td class="zh">重复……次并取平均</td><td class="eg">Each condition was repeated ___ times, and the mean was used.<i>知识体系 4.10 · <a class="kn" href="knowledge.html#s5-3" title="查看相关知识：知识体系 5.3">相关知识</a></i></td></tr>
+<tr class="hit" id="e-decrease-at-a-constant-rate" data-k="decrease at a constant rate 以恒定速率下降 the temperature decreased at a constant rate after the heater was switched off.  方法与变量"><td class="en">decrease at a constant rate</td><td class="zh">以恒定速率下降</td><td class="eg">The temperature decreased at a constant rate after the heater was switched off.<i>教学例句（通用学术表达；例句为本表编写）</i></td></tr>
 </tbody></table>
 </section>
 <section id="s4"><h2><span class="num">04</span>常见词汇误用 <small style="font-size:13px;color:var(--ink3);font-weight:400">15 条 · 错在哪，怎么改</small></h2>
 <p class="sec-lead">每一条都对应前面四页里已经修订过的口径；左错右对，后面写原因与出处。</p>
-<div class="mis hit" data-k="undigested material excreted as faeces undigested material egested as faeces 排遗不是排泄：粪便是未消化的食物残余，从未进入细胞代谢。">
+<div class="mis hit" id="m-01" data-k="undigested material excreted as faeces undigested material egested as faeces 排遗不是排泄：粪便是未消化的食物残余，从未进入细胞代谢。">
 <p class="b"><s>undigested material excreted as faeces</s></p>
 <p class="g">undigested material egested as faeces</p>
 <p class="w">排遗不是排泄：粪便是未消化的食物残余，从未进入细胞代谢。</p>
 <div class="s">出处：范文 ER-BIO-01；知识体系 2.6</div></div>
-<div class="mis hit" data-k="a gene is a locus a gene is a dna sequence; a locus is its position on a chromosome 内容不等于地址：gene 是序列，locus 是位置。">
+<div class="mis hit" id="m-02" data-k="a gene is a locus a gene is a dna sequence; a locus is its position on a chromosome 内容不等于地址：gene 是序列，locus 是位置。">
 <p class="b"><s>a gene is a locus</s></p>
 <p class="g">a gene is a DNA sequence; a locus is its position on a chromosome</p>
 <p class="w">内容不等于地址：gene 是序列，locus 是位置。</p>
 <div class="s">出处：范文 §4.1；知识体系 2.6</div></div>
-<div class="mis hit" data-k="the graph is a straight line, so it is a proportional relationship the data support an approximately linear relationship over this range, though not an exactly proportional one 正比要求过原点（截距＝0）；截距不为零只能叫 linear。">
+<div class="mis hit" id="m-03" data-k="the graph is a straight line, so it is a proportional relationship the data support an approximately linear relationship over this range, though not an exactly proportional one 正比要求过原点（截距＝0）；截距不为零只能叫 linear。">
 <p class="b"><s>the graph is a straight line, so it is a proportional relationship</s></p>
 <p class="g">the data support an approximately linear relationship over this range, though not an exactly proportional one</p>
 <p class="w">正比要求过原点（截距＝0）；截距不为零只能叫 linear。</p>
 <div class="s">出处：范文 ER-PHY-01；知识体系 2.6</div></div>
-<div class="mis hit" data-k="the resistance rises with temperature. the resistance of a metallic wire increases with temperature. 金属导体的机制，不应推广到所有材料。">
+<div class="mis hit" id="m-04" data-k="the resistance rises with temperature. the resistance of a metallic wire increases with temperature. 金属导体的机制，不应推广到所有材料。">
 <p class="b"><s>The resistance rises with temperature.</s></p>
 <p class="g">The resistance of a metallic wire increases with temperature.</p>
 <p class="w">金属导体的机制，不应推广到所有材料。</p>
 <div class="s">出处：标准_v2 2.1／2.2</div></div>
-<div class="mis hit" data-k="mitosis makes body cells; meiosis makes gametes mitosis keeps the chromosome number; meiosis halves it — animal gametes are a typical context, not the definition 判据是染色体数目变化；配子只是典型情境。">
+<div class="mis hit" id="m-05" data-k="mitosis makes body cells; meiosis makes gametes mitosis keeps the chromosome number; meiosis halves it — animal gametes are a typical context, not the definition 判据是染色体数目变化；配子只是典型情境。">
 <p class="b"><s>mitosis makes body cells; meiosis makes gametes</s></p>
 <p class="g">mitosis keeps the chromosome number; meiosis halves it — animal gametes are a typical context, not the definition</p>
 <p class="w">判据是染色体数目变化；配子只是典型情境。</p>
 <div class="s">出处：知识体系 2.6；范文 §2</div></div>
-<div class="mis hit" data-k="mass is the amount of substance mass is a measure of inertia (kg); amount of substance is measured in mol 质量与物质的量是两个物理量，单位不同。">
+<div class="mis hit" id="m-06" data-k="mass is the amount of substance mass is a measure of inertia (kg); amount of substance is measured in mol 质量与物质的量是两个物理量，单位不同。">
 <p class="b"><s>mass is the amount of substance</s></p>
 <p class="g">mass is a measure of inertia (kg); amount of substance is measured in mol</p>
 <p class="w">质量与物质的量是两个物理量，单位不同。</p>
 <div class="s">出处：知识体系 2.6</div></div>
-<div class="mis hit" data-k="sustainable means replenishment is at least as fast as consumption sustainable covers resource use, ecological carrying capacity, intergenerational equity and socio-economic conditions 可持续的范围更广，不能简化为「补充速度 ≥ 消耗速度」。">
+<div class="mis hit" id="m-07" data-k="sustainable means replenishment is at least as fast as consumption sustainable covers resource use, ecological carrying capacity, intergenerational equity and socio-economic conditions 可持续的范围更广，不能简化为「补充速度 ≥ 消耗速度」。">
 <p class="b"><s>sustainable means replenishment is at least as fast as consumption</s></p>
 <p class="g">sustainable covers resource use, ecological carrying capacity, intergenerational equity and socio-economic conditions</p>
 <p class="w">可持续的范围更广，不能简化为「补充速度 ≥ 消耗速度」。</p>
 <div class="s">出处：知识体系 2.6</div></div>
-<div class="mis hit" data-k="heat = temperature；heat rises heat is energy in transit (j); temperature reflects how hot or cold something is 热量是过程量，温度是状态量。">
+<div class="mis hit" id="m-08" data-k="heat = temperature；heat rises heat is energy in transit (j); temperature reflects how hot or cold something is 热量是过程量，温度是状态量。">
 <p class="b"><s>heat = temperature；heat rises</s></p>
 <p class="g">heat is energy in transit (J); temperature reflects how hot or cold something is</p>
 <p class="w">热量是过程量，温度是状态量。</p>
 <div class="s">出处：知识体系 2.6</div></div>
-<div class="mis hit" data-k="the three titres agree, so the accuracy is good the three titres agree, so the precision is good; accuracy depends on where the end point is judged 彼此一致只证明精密度，不证明准确度。">
+<div class="mis hit" id="m-09" data-k="the three titres agree, so the accuracy is good the three titres agree, so the precision is good; accuracy depends on where the end point is judged 彼此一致只证明精密度，不证明准确度。">
 <p class="b"><s>the three titres agree, so the accuracy is good</s></p>
 <p class="g">the three titres agree, so the precision is good; accuracy depends on where the end point is judged</p>
 <p class="w">彼此一致只证明精密度，不证明准确度。</p>
 <div class="s">出处：范文 §4.5 Level 2／3</div></div>
-<div class="mis hit" data-k="operating error is a third type of error types are systematic and random; operation is a cause 类型（按方向）与成因是两个维度。">
+<div class="mis hit" id="m-10" data-k="operating error is a third type of error types are systematic and random; operation is a cause 类型（按方向）与成因是两个维度。">
 <p class="b"><s>operating error is a third type of error</s></p>
 <p class="g">types are systematic and random; operation is a cause</p>
 <p class="w">类型（按方向）与成因是两个维度。</p>
 <div class="s">出处：知识体系 4.8</div></div>
-<div class="mis hit" data-k="systematic error does not change the slope zero offset does not change the slope, but a proportional-factor error does 系统误差有亚型：零点偏移、比例因子误差、方法偏差。">
+<div class="mis hit" id="m-11" data-k="systematic error does not change the slope zero offset does not change the slope, but a proportional-factor error does 系统误差有亚型：零点偏移、比例因子误差、方法偏差。">
 <p class="b"><s>systematic error does not change the slope</s></p>
 <p class="g">zero offset does not change the slope, but a proportional-factor error does</p>
 <p class="w">系统误差有亚型：零点偏移、比例因子误差、方法偏差。</p>
 <div class="s">出处：知识体系 4.8</div></div>
-<div class="mis hit" data-k="human error source + mechanism + effect + improvement 只说成因不构成完整评价；要写清机制、影响方向与改进。">
+<div class="mis hit" id="m-12" data-k="human error source + mechanism + effect + improvement 只说成因不构成完整评价；要写清机制、影响方向与改进。">
 <p class="b"><s>human error</s></p>
 <p class="g">source + mechanism + effect + improvement</p>
 <p class="w">只说成因不构成完整评价；要写清机制、影响方向与改进。</p>
 <div class="s">出处：知识体系 4.8</div></div>
-<div class="mis hit" data-k="estimate means giving an order of magnitude estimate means an approximate value under a stated assumption 估算要给近似值并说明假设，不只是量级。">
+<div class="mis hit" id="m-13" data-k="estimate means giving an order of magnitude estimate means an approximate value under a stated assumption 估算要给近似值并说明假设，不只是量级。">
 <p class="b"><s>Estimate means giving an order of magnitude</s></p>
 <p class="g">Estimate means an approximate value under a stated assumption</p>
 <p class="w">估算要给近似值并说明假设，不只是量级。</p>
 <div class="s">出处：标准_v2 2.1</div></div>
-<div class="mis hit" data-k="suggest one reason → write two reasons answer exactly one reason when the question asks for one 按题目要求作答，多写的不是得分点。">
+<div class="mis hit" id="m-14" data-k="suggest one reason → write two reasons answer exactly one reason when the question asks for one 按题目要求作答，多写的不是得分点。">
 <p class="b"><s>Suggest one reason → write two reasons</s></p>
 <p class="g">answer exactly one reason when the question asks for one</p>
 <p class="w">按题目要求作答，多写的不是得分点。</p>
 <div class="s">出处：标准_v2 2.1；小视频 A04</div></div>
-<div class="mis hit" data-k="must write because before every causal claim the causal link must be explicit in the syntax — connectives, clauses, participles and nominalisation all work 句法上清晰即可，不要求固定连接词。">
+<div class="mis hit" id="m-15" data-k="must write because before every causal claim the causal link must be explicit in the syntax — connectives, clauses, participles and nominalisation all work 句法上清晰即可，不要求固定连接词。">
 <p class="b"><s>must write because before every causal claim</s></p>
 <p class="g">the causal link must be explicit in the syntax — connectives, clauses, participles and nominalisation all work</p>
 <p class="w">句法上清晰即可，不要求固定连接词。</p>
@@ -830,10 +872,10 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
 <div class="note w"><b>课程映射 ≠ 官方 Glossary 收录。</b>课程映射回答的是「这个词在 Guide 的课程内容／技能／器材／语境中有没有依据」，不是「IB 官方词汇表收了这个词的定义」。所以本页来源状态仍全部是 <b>Teaching</b>（Official 0 条）；30 是学科-词条单元数（15 个词条），不是 30 个单词；其中 13 个词条在所有适用学科均无独立条目。</div>
 <h3>来源与维护</h3>
 <div class="note"><b>定义不在这里立。</b>本页是检索层：核心术语的译名与知识体系 2.4／2.5 逐条一致（脚本核对）；有详细解释的词条带「知识」链接，直接跳到对应小节；辨析取自知识体系 2.6；例句取自《范文与例句》与《标准_v2》；常见误用对应已修订的口径。词汇表不得反向修改前四页——冲突时按首页「先证据、后职责」处理。</div>
-<div class="note w"><b>本版没有做／仍待办：</b>课程映射已完成，但它不等于 Glossary 收录，Official 仍 0 条；同一份工作簿的 5 条译名修订已并入（alkali/base、dilute、yield、refute the hypothesis、friction），「拆成独立词条／按词性拆分」的建议未做（会改 174 条计数），55 条「补充限定」尚未并入；未引教材书目，故不标 Textbook；Physics／Chemistry 的 Compare 仍为 PENDING；与 12 集小视频的逐集互链留到下一版。</div>
+<div class="note w"><b>本版没有做／仍待办：</b>课程映射已完成，但它不等于 Glossary 收录，Official 仍 0 条；同一份工作簿的 5 条译名修订已并入（alkali/base、dilute、yield、refute the hypothesis、friction），「拆成独立词条／按词性拆分」的建议未做（会改 174 条计数），55 条「补充限定」尚未并入；未引教材书目，故不标 Textbook；Physics／Chemistry 的 Compare 仍为 PENDING；12 集小视频的逐集互链已建好对应表，但视频尚未上线，词汇表暂不显示回链（避免点开没有 MP4 的死链接）；视频上线后把 <span class="mono">science_video_glossary_map.py</span> 的 <span class="mono">VIDEO_ONLINE</span> 置 True 即可。</div>
 <p class="sec-lead">维护：词表数据在 <span class="mono">science_glossary_data.py</span>；课程映射在 <span class="mono">science_glossary_mapping.py</span>（由 <span class="mono">export_glossary_mapping.py</span> 从工作簿导出，不自改）。改完跑 <span class="mono">build_glossary.py</span> 重生成、<span class="mono">glossary_qa.py</span> 自检（含与工作簿逐格回比）。</p>
 </section>
-<footer class="foot">Science English Glossary · v0.3 ／ 2027-01-01 ｜ 定义引《知识体系》v2.6 ／ 例句引《范文与例句》《标准_v2》｜ <a href="about.html" style="color:inherit">编制说明</a><br>本页为教学材料，非 IB 官方出版物。</footer>
+<footer class="foot">Science English Glossary · v0.4 ／ 2027-01-01 ｜ 定义引《知识体系》v2.6 ／ 例句引《范文与例句》《标准_v2》｜ <a href="about.html" style="color:inherit">编制说明</a><br>本页为教学材料，非 IB 官方出版物。</footer>
 </div>
 <script>
 (function(){
