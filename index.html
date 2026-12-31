@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IB 科学英语 · 五页体系</title>
+<title>IB 科学英语 · 学习资源</title>
 <style>
 :root{
   --bg:#f7f7f4;--paper:#fff;--ink:#1a1b19;--ink2:#43463f;--ink3:#7d827a;
   --line:#e4e4dd;--accent:#0f6e63;--accent2:#0a4f47;--soft:#eaf4f2;--soft2:#f4faf9;
-  --warn:#8f5606;--warn-soft:#fbf4e8;--warn-line:#ecdcc0;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);
@@ -17,115 +16,70 @@ body{margin:0;background:var(--bg);color:var(--ink);
 .wrap{max-width:860px;margin:0 auto;padding:44px 20px 80px}
 .kick{font-size:12px;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;font-weight:600}
 h1{font-size:30px;line-height:1.3;margin:8px 0 10px;letter-spacing:-.01em}
-.lead{color:var(--ink2);font-size:14.6px;margin:0 0 22px;max-width:46em}
-.ver{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
-.ver span{font-size:12.4px;color:var(--ink3);background:var(--paper);border:1px solid var(--line);
-  border-radius:100px;padding:3px 11px}
-.ver b{color:var(--accent);font-weight:600}
+.lead{color:var(--ink2);font-size:15.2px;margin:0 0 30px;max-width:46em}
 .cards{display:grid;gap:12px}
 a.card{display:block;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--line);
   border-radius:12px;padding:18px 20px;transition:.16s}
 a.card:hover{border-color:#c6dcd7;box-shadow:0 2px 14px rgba(15,110,99,.07);transform:translateY(-1px)}
-.num{font-size:12px;color:var(--accent);font-weight:600;letter-spacing:.08em}
+.card .num{font-size:12px;color:var(--accent);font-weight:600;letter-spacing:.08em}
 a.card h2{font-size:17.5px;margin:4px 0 6px;font-weight:600}
 a.card p{margin:0;font-size:13.8px;color:var(--ink2)}
-.meta{margin-top:8px;font-size:12.2px;color:var(--ink3)}
-h3{font-size:14px;margin:38px 0 10px;color:var(--ink2)}
-.note{border-left:3px solid var(--accent);background:var(--soft2);padding:12px 16px;
-  border-radius:0 8px 8px 0;font-size:13.6px;color:var(--ink2);margin:10px 0}
-.note.w{border-left-color:#c9902f;background:var(--warn-soft);color:#6d4204}
-ol{margin:8px 0 0;padding-left:20px;font-size:13.8px;color:var(--ink2)}
-table.scope{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:13.2px;background:var(--paper);
-  border:1px solid var(--line);border-radius:8px;overflow:hidden}
-table.scope th{text-align:left;font-weight:600;color:var(--ink3);font-size:12px;padding:8px 10px;
-  border-bottom:1px solid var(--line);background:#fbfbf8}
-table.scope td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
-table.scope tr:last-child td{border-bottom:none}
-li{margin:4px 0}
-footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:12.4px;color:var(--ink3)}
+.use{margin:26px 0 0;padding:14px 16px;border-left:3px solid var(--accent);background:var(--soft2);
+  border-radius:0 8px 8px 0;font-size:13.6px;color:var(--ink2)}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:12.4px;color:var(--ink3);line-height:1.8}
+footer a{color:var(--ink3)}
+footer a:hover{color:var(--accent)}
+@media (max-width:480px){
+  .wrap{padding:30px 16px 60px}
+  h1{font-size:26px}
+  a.card{padding:16px 16px}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <div class="kick">IB MYP / DP SCIENCE</div>
-  <h1>科学英语 · 五页体系</h1>
-  <p class="lead">知识体系说「科学上什么是正确的」，教学标准说「题目要求你做什么」，映射清单记录两者怎么对上，范文与例句把它们变成一句句能照着写的英文。</p>
-
-  <div class="ver">
-    <span>知识体系 <b>v2.5</b></span>
-    <span>教学标准 <b>v2.3</b></span>
-    <span>映射清单 <b>27 项</b></span>
-    <span>范文与例句 <b>v1.1</b></span>
-    <span>词汇表 <b>v0.2</b></span>
-    <span>更新 <b>2027-01-01</b></span>
-  </div>
+  <h1>科学英语 · 学习资源</h1>
+  <p class="lead">从理解科学概念，到读懂题目要求，再到用准确的英语表达科学答案。</p>
 
   <div class="cards">
     <a class="card" href="knowledge.html">
       <div class="num">01</div>
       <h2>知识体系</h2>
-      <p>科学概念、术语边界与模型适用条件。8 章 42 节，含 174 条核心术语、38 个指令动词条目（40 个独立词形 + 4 个短语型）。</p>
-      <div class="meta">来源性质分三类：有出处的规范描述 / 通行惯例 / 本体系自建的教学分类</div>
+      <p>学习科学概念与模型：术语边界、适用条件，以及概念之间的区别。</p>
     </a>
 
     <a class="card" href="standard.html">
       <div class="num">02</div>
       <h2>教学标准</h2>
-      <p>指令动词到底要你做什么、答题要满足什么条件。含 AO1–AO3 归组、25 张核心动词卡 + 6 项扩展、42 句功能句式。</p>
-      <div class="meta">AO 归组为「指令动词的分组」，不等于该学科只有三个 Assessment Objective</div>
+      <p>理解题目要求和指令词：每个动词到底要你做什么，答案要满足什么条件。</p>
     </a>
 
     <a class="card" href="mapping.html">
       <div class="num">03</div>
-      <h2>映射与修订清单</h2>
-      <p>逐项核对两份文件的关系：27 项映射、状态分级、待核清单。用于确认「同一件事在两页里说的是同一件事」。</p>
-      <div class="meta">已同步 / 仅使用版 / 主文件缺 / 待核，四态不混用</div>
+      <h2>映射清单</h2>
+      <p>了解知识模块之间的关系：同一主题在知识体系、教学标准与范文里如何对应。</p>
     </a>
 
     <a class="card" href="models.html">
       <div class="num">04</div>
       <h2>范文与例句</h2>
-      <p>36 条单句、12 篇短答、6 篇完整范文、6 组质量对照、7 条自检。每个示例都拆开讲「为什么这样写」。</p>
-      <div class="meta">全部为 Original example + Model answer，不含任何标为 Official 的内容</div>
+      <p>学习科学英语答案怎么写：从一句话到完整答案，配有结构拆解和常见失分写法。</p>
     </a>
 
     <a class="card" href="glossary.html">
       <div class="num">05</div>
       <h2>科学英语词汇表</h2>
-      <p>查词、辨析、应用：174 条核心术语、32 组易混辨析（18 词对 + 14 同词异义）、30 条常用表达、15 条常见误用。</p>
-      <div class="meta">定义一律引知识体系，不新造定义；课程映射已完成（174 条 × 三科，238／268 单元有依据，30 未找到）；来源状态仍全部标 Teaching（Official 0 条）</div>
+      <p>查词、辨析、掌握表达：术语是什么意思、和谁容易混、在答案里怎么用。</p>
     </a>
   </div>
 
-  <h3>先看适用范围：哪些内容对谁负责</h3>
-  <table class="scope">
-    <thead><tr><th>内容</th><th>适用范围</th><th>说明</th></tr></thead>
-    <tbody>
-      <tr><td>MYP 四条评分标准（A–D，每条 8 分）</td><td><b>MYP</b></td><td>引自 MYP Sciences 课程说明；Criterion D＝<i>Reflecting on the impacts of science</i>（反思科学的影响）</td></tr>
-      <tr><td>指令动词 AO1–AO3 归组</td><td><b>DP 框架</b>（主要）</td><td>只有 Biology 2025 的比较类两条核对到页码；Physics／Chemistry 标 PENDING</td></tr>
-      <tr><td>Compare／Compare and contrast 的定义</td><td><b>仅 Biology 2025</b></td><td>第 124–125 页；不得推广成「科学课统一要求」</td></tr>
-      <tr><td>38 个指令动词教学条目</td><td>本体系自建教学词库</td><td>不是 IB 官方全表；各科收录范围不同</td></tr>
-      <tr><td>174 条核心术语、42 句功能句式</td><td>跨学科通用科学英语（教学选编）</td><td>术语未逐条做完官方来源核验；句式属教学整理</td></tr>
-      <tr><td>MYP 完整指令动词清单</td><td><b>未收录</b></td><td>待取得学校发放的 MYP Sciences 材料</td></tr>
-      <tr><td>词汇表（174 术语／32 组辨析／30 表达）</td><td><b>检索层</b>（跨学科）</td><td>定义为引用，不新增；2027-01-01 已完成 DP 三科 Guide 2025 课程映射（238／268 单元有依据，30 单元未找到），课程映射不等于 IB 官方 Glossary 收录；本版全部标 Teaching</td></tr>
-    </tbody>
-  </table>
-
-  <h3>页面冲突时：先证据，后职责</h3>
-  <ol>
-    <li><b>第一步 · 证据裁决。</b>出现冲突，先回到 IB 原始文件或可靠的科学依据核验。无法核实的内容，两份文件都标 <b>待核</b>，不传播未经证实的结论——<b>主文件不自动正确，层级不能替证据</b>。</li>
-    <li><b>第二步 · 职责裁决。</b>核实之后：科学概念、术语与模型边界以<b>知识体系</b>为准；指令动词释义、AO 归属与答题要求以<b>教学标准</b>为准；范文与例句只负责<b>怎么表达</b>，不得反向修改前两页的规则。</li>
-  </ol>
-
-  <div class="note w"><b>关于「官方」二字：</b>整套材料里凡标为「官方」的内容，均给出学科、版本、首考年份与页码；无法取得原文的，一律标 <b>PENDING</b> 并说明补齐方式。<b>没有标注的内容，不得引作 IB 官方要求</b>——其中相当一部分是本体系自建的教学框架（四认知梯度、九个功能模块、失分八型、三层语言体系）。</div>
-
-  <div class="note"><b>本页未收录：</b>本轮的内部审查报告（三页面审查报告），属工作记录，不作为教学材料发布。</div>
+  <div class="use">刚开始用：先看 <b>01 知识体系</b> 把概念弄懂，再用 <b>02 教学标准</b> 看清题目在问什么，然后到 <b>04 范文与例句</b> 对照写法，遇到生词或混淆时查 <b>05 词汇表</b>。</div>
 
   <footer>
-    科学英语五页体系 · 更新 2027-01-01<br>
-    知识体系 v2.5 ／ 标准_v2 v2.3 ／ 映射清单（终版）／ 范文与例句 v1.1 ／ 词汇表 v0.2<br>
-    全部内容为教学材料，非 IB 官方出版物，也不等同于任何考试的评分标准。
+    全部内容为教学材料，非 IB 官方出版物，也不等同于任何考试的评分标准。<br>
+    <a href="about.html">编制说明</a>
   </footer>
 
 </div>
