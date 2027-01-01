@@ -46,6 +46,21 @@ summary{cursor:pointer;font-size:13.5px;color:var(--ink3);font-weight:600;line-h
 details h3{font-size:14.5px;margin:16px 0 4px;color:var(--ink)}
 details p{font-size:12.8px;color:var(--ink3);line-height:1.78;margin:0 0 8px}
 details ul{font-size:12.8px;color:var(--ink3)}
+details h4{font-size:13.4px;margin:14px 0 4px;color:var(--ink2)}
+details table{font-size:12.6px;min-width:640px}
+details th{white-space:nowrap;padding:7px 9px;font-size:11.8px}
+details td{padding:7px 9px}
+details .note{margin:10px 0;font-size:12.8px}
+.ts{overflow-x:auto;margin:8px 0}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.4px;color:var(--accent2)}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:5px;font-weight:600;white-space:nowrap}
+.p-ok{background:#eaf5ee;color:#1f6b45;border:1px solid #cbe5d5}
+.p-use{background:#eef1f4;color:#41525e;border:1px solid #d8e0e6}
+.p-add{background:#fbf4e8;color:#8f5606;border:1px solid #ecdcc0}
+.p-pend{background:#eef0f6;color:#5a5f7a;border:1px solid #d9deea}
+.ref{margin-top:14px;font-size:13px;color:var(--ink3)}
+.ref a{color:var(--ink3)}
+.ref a:hover{color:var(--accent)}
 @media (max-width:480px){
   .wrap{padding:28px 16px 60px}
   h1{font-size:25px}
@@ -65,6 +80,10 @@ html{scroll-padding-top:58px}
 .sitebar-links a{flex:0 0 auto;font-size:12.8px;color:#5f655e;text-decoration:none;padding:4px 9px;border-radius:6px;white-space:nowrap}
 .sitebar-links a:hover{color:#0f6e63;background:#edf4f2}
 .sitebar-links a.on{color:#0f6e63;font-weight:600;background:#e4f0ed}
+.sitebar-links a.aux{color:#8a8f86}
+.sitebar-links a.aux:hover{color:#0f6e63;background:#edf4f2}
+.sitebar-links a.aux.on{color:#0f6e63;font-weight:600;background:#e4f0ed}
+.sitebar-sep{flex:0 0 auto;width:1px;height:14px;background:#dfdbd1;margin:0 6px}
 .pagetoc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:18px 0 24px;padding:10px 14px;border:1px solid #e4e4dd;border-radius:10px;background:#f6f6f1;font-size:13px;line-height:1.6;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
 .pagetoc:before{content:"本页目录";font-size:11px;letter-spacing:.12em;color:#8a8f86;margin-right:6px;white-space:nowrap}
 .pagetoc a{color:#4b5049;text-decoration:none;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #e4e4df;white-space:nowrap}
@@ -78,7 +97,7 @@ html{scroll-padding-top:58px}
 </style>
 </head>
 <body>
-<nav class="sitebar" aria-label="站点导航"><div class="sitebar-in"><a class="sitebar-brand" href="index.html">IB 科学英语</a><div class="sitebar-links"><a href="knowledge.html">01 知识体系</a><a href="standard.html">02 教学标准</a><a href="mapping.html">03 映射清单</a><a href="models.html">04 范文与例句</a><a href="glossary.html">05 词汇表</a><a href="videos.html">06 小视频</a><a href="about.html" class="on" aria-current="page">编制说明</a></div></div></nav>
+<nav class="sitebar" aria-label="站点导航"><div class="sitebar-in"><a class="sitebar-brand" href="index.html">IB 科学英语</a><div class="sitebar-links"><a href="knowledge.html">01 知识体系</a><a href="standard.html">02 教学标准</a><a href="models.html">03 范文与例句</a><a href="glossary.html">04 词汇表</a><a href="videos.html">05 小视频</a><span class="sitebar-sep" aria-hidden="true"></span><a href="mapping.html" class="aux">映射清单</a><a href="about.html" class="aux on" aria-current="page">编制说明</a></div></div></nav>
 <div class="wrap">
 
   <div class="kick">IB MYP / DP SCIENCE · ABOUT</div>
@@ -86,29 +105,30 @@ html{scroll-padding-top:58px}
   <p class="lead">这个网站做什么、内容从哪里来，以及哪些是 IB 文件里的说法、哪些是本体系的教学整理。</p>
 
   <div class="ver">
-    <span>知识体系 <b>v2.6</b></span>
+    <span>知识体系 <b>v2.7</b></span>
     <span>教学标准 <b>v2.4</b></span>
-    <span>映射清单 <b>未升版</b></span>
-    <span>范文与例句 <b>v1.1</b></span>
+    <span>映射清单 <b>维护参考</b></span>
+    <span>范文与例句 <b>v1.2</b></span>
     <span>词汇表 <b>v0.5</b></span>
+    <span>小视频 <b>12 集</b></span>
     <span>更新 <b>2027-01-01</b></span>
   </div>
 
   <h2>这个网站是什么</h2>
   <p>面向 IB MYP / DP 学生的科学英语学习资源：理解科学概念和术语、读懂题目中的指令词、学习用英文表达科学答案，并在遇到易混词时查词、辨析。它不是 IB 官方出版物，不替代学校课程、教材，也不等同于任何考试的评分标准。</p>
 
-  <h2>六个部分</h2>
+  <h2>五个学习入口</h2>
   <table>
-    <thead><tr><th style="width:22%">页面</th><th>学生用途</th></tr></thead>
+    <thead><tr><th style="width:24%">页面</th><th>学生用途</th></tr></thead>
     <tbody>
       <tr><td><a href="knowledge.html">01 知识体系</a></td><td>学习科学概念与模型：术语边界、适用条件，以及概念之间的区别。</td></tr>
       <tr><td><a href="standard.html">02 教学标准</a></td><td>理解题目要求和指令词：每个动词要你做什么，答案要满足什么条件。</td></tr>
-      <tr><td><a href="mapping.html">03 映射清单</a></td><td>了解知识模块之间的关系，以及不同页面之间的对应关系。</td></tr>
-      <tr><td><a href="models.html">04 范文与例句</a></td><td>学习科学英语答案怎么写：从一句话到完整答案，附结构拆解和常见失分写法。</td></tr>
-      <tr><td><a href="glossary.html">05 科学英语词汇表</a></td><td>查词、辨析、掌握表达：术语是什么意思、和谁容易混、在答案里怎么用。</td></tr>
-      <tr><td><a href="videos.html">06 科学英语小视频</a></td><td>12 支一分钟左右的示范：先问一句，再看图讲解，自己判一判，最后跟读一句英文；每集附 3–5 条相关词汇。</td></tr>
+      <tr><td><a href="models.html">03 范文与例句</a></td><td>学习科学英语答案怎么写：从一句话到完整答案，附结构拆解和常见失分写法。</td></tr>
+      <tr><td><a href="glossary.html">04 科学英语词汇表</a></td><td>查词、辨析、掌握表达：术语是什么意思、和谁容易混、在答案里怎么用。</td></tr>
+      <tr><td><a href="videos.html">05 科学英语小视频</a></td><td>12 支约 1–2 分钟的示范：先问一句，再看图讲解，自己判一判，最后跟读一句英文；每集附 3–5 条相关词汇。</td></tr>
     </tbody>
   </table>
+  <p class="ref">另有 <a href="mapping.html">映射清单</a>：两份主文件的 27 项对应关系与维护规则，是编制与维护参考，不是学习入口——学习时不必先读。本页（编制说明）记录版本、修订历史与审校说明。</p>
 
   <h2>内容从哪里来</h2>
   <p>页面里的内容分三类标注：</p>
@@ -133,26 +153,41 @@ html{scroll-padding-top:58px}
     <li><b>知识体系 v2.6</b>：3.5 的 Estimate 改为「在合理假设下给出近似值，可以说明估算依据；近似值不一定只要求数量级，具体精度取决于题目情境」；2.5 的核心术语译名与教学标准、词汇表统一（alkali/base、dilute、yield／percentage yield、friction、immunity）；各节增加锚点，供词汇表跳转。</li>
     <li><b>教学标准 v2.4</b>：3.2 核心术语译名同步；其余术语、指令动词分组与答题规则未改。</li>
     <li><b>词汇表 v0.5</b>：核心术语、常用表达、常见误用带条目锚点，并与 12 集小视频双向互链——视频页每集列 3–5 条相关词汇；词汇表的 39 个条目上出现「观看相关讲解」回链，点击跳到对应视频。v0.4 的条目锚点与 v0.3 的欧姆定律例句条件、「知识」链接保留。</li>
-    <li><b>新增 06 科学英语小视频</b>：12 支视频每集约 1 分钟，结构为「问题钩子 → 图示讲解 → 自测揭晓 → 英文句跟读」；不是 AI 生成画面，全部图示为程序化绘制。</li>
-    <li><b>范文与例句</b>：仅同步 SE-PHY-008 的欧姆定律例句条件（版本仍为 v1.1，属直接冲突修正）。</li>
+    <li><b>新增 05 科学英语小视频</b>：12 支视频每集约 1–2 分钟，结构为「问题钩子 → 图示讲解 → 自测揭晓 → 英文句跟读」；不是 AI 生成画面，全部图示为程序化绘制。</li>
+    <li><b>范文与例句</b>：仅同步 SE-PHY-008 的欧姆定律例句条件（当时版本仍为 v1.1，属直接冲突修正）。</li>
     <li><b>映射清单</b>：本轮不升版，仅更新基准版本引用。首页改为学生导读，并新增本页。</li>
+  </ul>
+
+  <h2>2027-01-01 收尾补丁（学生端信息减负）</h2>
+  <ul>
+    <li><b>知识体系 v2.7</b>：2.5 只保留学生需要的说明（本词表为选编，不是 IB 完整课程词表）；原「审校状态」标题与 268／238／30 等课程映射统计移出，归入本页「术语与课程映射」与下方明细。</li>
+    <li><b>小视频</b>：A01 卡片标题改为「Biology 2025：Compare 只写相同点」——封面本身已写 IB Biology Guide · First assessment 2025，集未重录；全站关于时长的说明统一为「约 1–2 分钟」（实际 57.6–105.4 秒）。</li>
+    <li><b>范文与例句 v1.2</b>：SE-BIO-009 标明为简化表达示例，不是完整的 Explain 展开，并补上完整答案的落点——粒子沿浓度梯度由高浓度区向低浓度区净移动。</li>
+    <li><b>映射清单</b>：重新定位为编制与维护参考，不再编号、不作为学习入口；逐项定点修订、2026-12-31 小修订、2027-01-01 术语课程映射复核等记录集中到本页。</li>
+    <li><b>首页与顶部导航</b>：学习入口改为五项——01 知识体系／02 教学标准／03 范文与例句／04 词汇表／05 小视频；映射清单与编制说明以分隔线隔开、列为编制参考。</li>
   </ul>
 
   <div class="note"><b>关于「官方」二字：</b>页面里凡标为「官方」的内容，都给出学科、版本、首考年份与页码；无法取得原文的标 <b>PENDING</b>。没有标注的内容不得引作 IB 官方要求。课程映射只说明「某词在 Guide 的课程内容或技能中是否有依据」，不等于官方词汇表收录。</div>
 
   <h2>版本与维护</h2>
-  <p>当前版本：知识体系 v2.6 ／ 教学标准 v2.4 ／ 映射清单（未升版）／ 范文与例句 v1.1 ／ 词汇表 v0.5 ／ 小视频（12 集）。更新日期：2027-01-01。各内容页不再显示版本修订说明；需要查修订内容时，展开下面的记录。内部审校与逐项修订记录保留在映射清单。</p>
+  <p>当前版本：知识体系 v2.7 ／ 教学标准 v2.4 ／ 范文与例句 v1.2 ／ 词汇表 v0.5 ／ 小视频（12 集）／ 映射清单（维护参考，不编号）。更新日期：2027-01-01。各内容页不再显示版本修订说明；版本、修订历史与审校说明统一记在本页，展开下面的记录可查。映射清单只保留两份主文件的 27 项对应关系与维护规则。</p>
 
   <details>
     <summary>版本修订记录（备查）</summary>
+    <h3>知识体系 v2.7（2027-01-01，收尾补丁）</h3>
+    <p>只做学生端信息减负：2.5 的「审校状态」标题与课程映射统计（268／238／30 等）移出正文，只留一句学生需要的说明——本词表为跨模块核心科学术语选编，不是 IB 完整课程词表，具体学科术语及其适用范围以对应课程内容和教学材料为准；统计与边界见本页「术语与课程映射」及下方明细。定义、词条、结构未改。</p>
+
     <h3>知识体系 v2.6（2027-01-01）</h3>
-    <p>只做学生端一致性修订：3.5 的 Estimate 定义、2.5 的核心术语译名、章节锚点（供词汇表跳转）；不扩章、不扩词表、不新增句型。三类文本分别标注：有出处的规范描述（依据 IB Glossary of command terms、各学科指南——其中指令动词 Compare 实际核对到页码的只有 Biology 2025；术语课程映射见 2.5 审校状态——与 MYP Sciences 课程说明）、通行惯例（课堂与教材常见做法，非硬性规定）、本体系自建的教学分类（四认知梯度、九个功能模块、失分八型、38 条目教学词库，均为教学框架，非 IB 官方分类）。凡未标注出处者，不应引作官方要求。</p>
+    <p>只做学生端一致性修订：3.5 的 Estimate 定义、2.5 的核心术语译名、章节锚点（供词汇表跳转）；不扩章、不扩词表、不新增句型。三类文本分别标注：有出处的规范描述（依据 IB Glossary of command terms、各学科指南——其中指令动词 Compare 实际核对到页码的只有 Biology 2025；术语课程映射见本页「术语与课程映射」——与 MYP Sciences 课程说明）、通行惯例（课堂与教材常见做法，非硬性规定）、本体系自建的教学分类（四认知梯度、九个功能模块、失分八型、38 条目教学词库，均为教学框架，非 IB 官方分类）。凡未标注出处者，不应引作官方要求。</p>
     <p>v2.6 要点：① 3.5 Estimate 改为「在合理假设下给出近似值，可以说明估算依据；不限于数量级」，配套英文表达 Assuming that …, the estimated value is approximately …；② 2.5 核心术语译名与教学标准、词汇表统一：alkali／base、dilute（动词／形容词）、yield／percentage yield、friction、immunity；③ 各节增加锚点（如 #s2-6、#s4-8），供词汇表「知识」链接跳转。</p>
-    <p>v2.5：2.5 审校状态更新——174 条已完成 DP Biology／Physics／Chemistry Guide（First assessment 2025）课程映射（238／268 个学科-词条单元有依据、30 个未找到）；课程映射不等于 IB 官方 Glossary 收录。</p>
+    <p>v2.5：174 条完成 DP Biology／Physics／Chemistry Guide（First assessment 2025）课程映射（238／268 个学科-词条单元有依据、30 个未找到）；课程映射不等于 IB 官方 Glossary 收录。该说明当时写在 2.5，v2.7 起统计移入本页。</p>
     <p>v2.4／v2.3（已并入正文）：3.9 六词表与三处数字修正；Criterion D 全称；2.6 核正为十八组；Compare 按 Biology 2025 第 124–125 页限「只要求相同点」；计数 38／40／4；4.8 误差改两维；gene／locus／allele、mitosis、heat／temperature、terminal velocity 术语修订。</p>
 
     <h3>教学标准 v2.4（2027-01-01）</h3>
     <p>规模：词条 174（25 核心 + 6 扩展）、句式 42；适用 MYP 科学 / DP 理科。修订：① 3.2 核心术语译名与知识体系 2.6／词汇表统一（alkali／base、dilute、yield、friction、immunity）；② 2.1 Estimate 释义与知识体系 3.5 一致：在合理假设下给出近似值，不限于数量级；③ 其余术语、指令动词分组与答题规则未改。v2.3／v2.2／v2.1 的修订（六词表数字、Suggest／Explain 措辞、Compare 定义限 Biology 2025、Compare 卡移入 AO3、Evaluate 条件化、因果句法、三处术语、终端速度等）已并入正文，不再单列。</p>
+
+    <h3>范文与例句 v1.2（2027-01-01）</h3>
+    <p>只改一处：SE-BIO-009（Diffusion &amp; temperature）的拆解中增加「边界」一行——标明这是简化表达示例，不是完整的 Explain 展开；完整答案还要落到净移动：粒子沿浓度梯度由高浓度区向低浓度区净移动，温度升高使这一净移动更快。例句原文未改。</p>
 
     <h3>范文与例句 v1.1（2026-11-24，并经 2027-01-01 同步）</h3>
     <p>规模：单句 36、短答 12、范文 6、质量对照 6 组；性质：教学应用层。v1.1 五处定点修订：① ER-BIO-01 把 undigested material excreted as faeces 改为 egested as faeces——粪便是未消化物质经排遗排出，不是代谢废物经排泄排出，egestion 与 excretion 不能互换；② SA-PHY-04 题目要求 one reason，原答案给了两个，已改为只给空气阻力，并修正「整个下落过程加速度都小于 g」的说法——从静止释放瞬间 v = 0、阻力为零，加速度仍为 g；两个原因与「哪一端延迟」的辨析移入下方提示框；③ ER-PHY-01 数据改为与恒定摩擦模型完全自洽（1.21 → 1.18 m s⁻²），使三行 F / a 与所提模型逐行对上；并补「真实数据还含随机散布，不能全归因于恒定摩擦」的边界；④ §0.2 删去「同义改写常常扣分」，改为「关键术语用错或改变科学含义时可能失分」；⑤ ER-PHY-01 首段删去 through the origin——与后文「模型给出 F 轴截距 0.01 N」直接矛盾；改为 straight-line relationship / increases approximately linearly，结论句的 proportional 一并改为 linear，并补「linear ≠ proportional」一条辨析。2027-01-01 仅同步 SE-PHY-008 欧姆定律例句的 ohmic resistor at constant temperature 条件（直接冲突修正）。</p>
@@ -161,7 +196,115 @@ html{scroll-padding-top:58px}
     <p>v0.5：12 集小视频上线，39 个条目锚点增加「观看相关讲解」回链；视频页每集列 3–5 条相关词汇。v0.4：核心术语、常用表达、常见误用增加条目锚点（t-／e-／m-），为视频互链做准备。v0.3：欧姆定律例句补 ohmic resistor at constant temperature 条件；核心术语增加「知识」链接。v0.2：完成 174 条术语的 DP 三科 2025 Guide 课程映射（238／268 个学科-词条单元有依据，30 个未找到独立条目，涉 15 个词条）；按审校修订 5 处译名（alkali／base、dilute、yield、refute the hypothesis、friction）。v0.1：新增第五页，174 术语 / 32 组辨析 / 30 表达 / 15 误用。</p>
 
     <h3>小视频与站点（2027-01-01）</h3>
-    <p>12 支小视频上线（videos.html，12 支 MP4 置于站点根目录），每集约 1 分钟，结构为「问题钩子 → 图示讲解 → 自测揭晓 → 英文句跟读」。首页新增 06 卡片，各子页统一顶部站点导航；词汇表页内目录独立。各内容页的版本修订说明统一移入本页。</p>
+    <p>12 支小视频上线（videos.html，12 支 MP4 置于站点根目录），每集约 1–2 分钟，结构为「问题钩子 → 图示讲解 → 自测揭晓 → 英文句跟读」。首页新增小视频卡片，各子页统一顶部站点导航；词汇表页内目录独立。各内容页的版本修订说明统一移入本页。</p>
+  </details>
+
+  <details>
+    <summary>审校与定点修订明细（备查）</summary>
+    <p>以下是从映射清单移入的逐项审校与修订记录。版本概要见上方「版本修订记录」；映射清单只保留两份主文件的 27 项对应关系与维护规则。</p>
+<h3>定点修订（P0／P1，10 项）</h3>
+<p>下表是 2026-12 定点修订的<b>实际改动</b>。每项都写完就回最终文件里搜过一遍，确认改后的文本确实存在、旧的表述已消失——不是"计划要改"。</p>
+
+<h4>P0 · 必须完成（3 项）</h4>
+<div class="ts">
+<table>
+  <thead><tr><th>#</th><th>项目</th><th>原状</th><th>现状</th><th>依据 / 落点</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td><span class="mono">Compare</span> 的定义与来源</td><td>上一轮改成"Group 4 科学指南统一要求异同"——一科的做法被推广成全部 Group 4 的规则，且无原文</td><td>改为按已核对的原文：<b><span class="mono">Compare</span> 只要求相同点</b>，<b><span class="mono">Compare and contrast</span> 要求异同</b>；<b>明确只覆盖 Biology 一个学科一个版本</b>，Physics／Chemistry 标 PENDING</td><td>IB <i>Biology Guide</i>／Biology／First assessment 2025／第 124–125 页。<br>落点：知识体系 3.6、3.9、附录④；标准_v2 2.1、2.4、附录</td></tr>
+    <tr><td>2</td><td>指令动词计数</td><td>1.2 仍写"38 个条目（35 动词 + 3 短语型）"；1.2 注释还残留"与 35 相差约 20 倍"</td><td>统一为 <b>38 个教学条目 / 40 个独立词形 / 4 个短语型</b>，并在 1.2 注里写明三个数字是同一批内容的三种数法</td><td>脚本实点：38 张卡、40 词形（<span class="mono">Recall/Recognise</span>、<span class="mono">Draw/Sketch</span> 各计 2）、4 个短语型。非倒推</td></tr>
+    <tr><td>3</td><td>4.8 误差分类</td><td>表里"操作问题"与系统误差、随机误差并列成三类，与本节紧接着的解释（操作可表现为系统或随机）自相矛盾</td><td>拆成两个维度：<b>误差类型</b>（系统／随机，仅两种）＋<b>可能成因</b>（仪器／方法／操作／环境）。操作问题归成因</td><td>本节内部逻辑；派生版 4.4 同结构（并补成因表）</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h4>P1 · 科学准确性与英语表达（7 项）</h4>
+<div class="ts">
+<table>
+  <thead><tr><th>#</th><th>项目</th><th>原状</th><th>现状</th><th>落点</th></tr></thead>
+  <tbody>
+    <tr><td>4</td><td><span class="mono">gene</span> / <span class="mono">allele</span></td><td>两份文件都把 gene 解释成"位点／位置"</td><td>gene＝有特定功能的一段 DNA 序列；locus＝该基因在染色体上的位置；allele＝同一基因座上该基因的不同形式</td><td>知识体系 2.6；标准_v2 3.4</td></tr>
+    <tr><td>5</td><td><span class="mono">heat</span> / <span class="mono">temperature</span></td><td>学生版"温度是分子平均动能的量度"，过度简化、且未标模型</td><td>温度反映冷热程度；<b>在理想气体模型中</b>与粒子平均平动动能成正比。知识体系原有的模型边界保留</td><td>标准_v2 3.4；知识体系 2.6（同步措辞）</td></tr>
+    <tr><td>6</td><td><span class="mono">mitosis</span> / <span class="mono">meiosis</span></td><td>学生版"有丝分裂产生体细胞；减数分裂产生配子"，把情境当定义</td><td>改为按<b>染色体数目</b>表述（不变／减半）；动物配子降为"典型情境"，明示不是定义</td><td>标准_v2 3.4；知识体系 2.6（同步）</td></tr>
+    <tr><td>7</td><td><span class="mono">terminal velocity</span></td><td>学生版译"收尾速度"，与知识体系"终端速度"不一致</td><td>全局统一为<b>终端速度</b></td><td>标准_v2 3.2 物理词表</td></tr>
+    <tr><td>8</td><td>因果表达</td><td>标准_v2 4.6 写"必须写 because／therefore／which causes"</td><td>改为"因果关系要在句法上清晰，但不必固定用某个连接词；连词、从句、分词结构、名词化都可承担"</td><td>标准_v2 4.6；同时对齐 2.1 Explain 卡与 2.2 表（原"必须能听到因为"）</td></tr>
+    <tr><td>9</td><td>AO 分组的视觉与概念边界</td><td>Compare 卡徽标是 AO3，<b>卡片本身仍在 AO2 区域</b>——只改徽标没改位置</td><td>卡片<b>实体移入</b> AO3 区（排在 Analyse 之后）；2.1 标题改为"指令动词的 AO1–AO3 三组"，并写明 Biology 2025 另有 AO4（调查技能），不暗示该科只有三个 AO</td><td>标准_v2 2.1；知识体系 3.1</td></tr>
+    <tr><td>10</td><td><span class="mono">Evaluate</span> 的绝对化表述</td><td>"两种都只拿一半"——没有统一评分依据</td><td>改为条件性：缺依据或缺整体判断，可能无法满足完整评价要求；具体得分看题目与 markscheme</td><td>标准_v2 2.1 Evaluate 卡；2.3 表头"必须出现"改"通常要出现"</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h4>P2 · 本轮明确不做</h4>
+<div class="ts">
+<table>
+  <thead><tr><th>内容</th><th>为什么不做</th><th>处置</th></tr></thead>
+  <tbody>
+    <tr><td>逐条核对 174 条术语的准确性</td><td>工作量与收益不匹配；本轮只核了被点名的三组</td><td>报告 §五 明确写"未逐条核对"，不声称全审</td></tr>
+    <tr><td>补 Physics／Chemistry 的 Compare 措辞</td><td>无原文，任何写法都是猜</td><td>标 PENDING，不推测</td></tr>
+  </tbody>
+</table>
+</div>
+
+
+<h3>2026-12-31 小修订（知识体系 v2.4／标准_v2 v2.3）</h3>
+<p>本轮是<b>小版本准确性修订</b>：不改结构、不扩章、不增词条，只处理审阅指出的内容错误与跨页治理问题。四项 P0／P1 之外的连带修正（Deduce 行斜率、Suggest 行与「70 °C 以上变平」冲突）也在同一张表内一并修掉。</p>
+<div class="ts">
+<table>
+  <thead><tr><th>#</th><th>问题</th><th>改法</th><th>落点</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td><span class="mono">Estimate</span> 示例「线性外推到 100 °C 约 8.6 Ω」：与斜率 0.065 不符（按 4.2 Ω 应为 9.4 Ω），且与「70 °C 以上趋势变平」矛盾</td><td>改为观测范围内估算：假设 20–60 °C 近似线性，30 °C 约 4.9 Ω；表后加「六行共用一组数据」注</td><td>标准_v2 2.2；知识体系 3.9（同表）</td></tr>
+    <tr><td>2</td><td>同表 <span class="mono">Deduce</span> 用 40/50 °C 两点（反算斜率 0.06 Ω/°C）与 0.065 不一致；<span class="mono">Suggest</span>「70 °C 那点偏低」与「70 °C 以上变平」冲突</td><td>Deduce 改为 20/60 °C 两点推 40 °C 约 5.5 Ω；Suggest 改为「70 °C 以上变平，可能是散热加快」</td><td>标准_v2 2.2；知识体系 3.9</td></tr>
+    <tr><td>3</td><td><span class="mono">Suggest</span> 卡写「写了就有分，不写是 0」，把「允许多解」写成评分承诺</td><td>改为条件性：允许多解不等于写了就有分；答案须符合情境、科学合理，具体得分看该题评分要求</td><td>标准_v2 2.1 Suggest 卡</td></tr>
+    <tr><td>4</td><td><span class="mono">Explain</span>「这是整份最常丢的分」是无统计依据的经验断言；示例未限定导体类型</td><td>改为「Explain 答题中常见的失分原因」；例句限定 <span class="mono">metallic wire</span>（金属导线），机制写明「金属晶格」</td><td>标准_v2 2.1 Explain 卡；2.2 表与对照句</td></tr>
+    <tr><td>5</td><td>首页裁决顺序与 §一 维护规则不一致（旧文只按职责分，未先查证据）</td><td>首页改为两步：第一步证据裁决（无法核实两份都标待核）；第二步职责裁决</td><td>网站首页 index.html</td></tr>
+    <tr><td>6</td><td>MYP／DP 适用范围散落正文与附录；Criterion D 只有中文「科学的影响」</td><td>首页增「适用范围」表；Criterion D 补英文全称 Reflecting on the impacts of science</td><td>首页；知识体系 1.3、4.9；标准_v2 1.1、1.3</td></tr>
+    <tr><td>7</td><td>第 12 项「主文件缺」长期挂账（六词对照表只在派生版）</td><td>知识体系 3.9 收入该表作为教学示例（标注「教学示例、不新增定义」）；状态改「已同步」，主文件缺归零</td><td>知识体系 3.9；本清单 §二 第 12 项</td></tr>
+    <tr><td>8</td><td>174 条术语易被读成「全部经逐项官方核验」</td><td>2.5 开头加审校状态声明：教学选编，非 IB 完整课纲词表；不代表全部完成逐项官方来源核验</td><td>知识体系 2.5</td></tr>
+    <tr><td>9</td><td>2.6 标称「十五组易混词」但表内 16 行；标准_v2 3.4 仅 15 组，mass／weight 与 renewable／sustainable 两行表述弱化（「质量是物质的量」「可持续＝补得不比用得慢」）</td><td>核正为 <b>十八组</b>：2.6 补 linear／proportional、egestion／excretion；3.4 补 diffusion／osmosis 等 3 组并按 2.6 原文改写两行</td><td>知识体系 2.6；标准_v2 3.4（词汇表第二层由此取材）</td></tr>
+  </tbody>
+</table>
+</div>
+<div class="note"><b>仍未做（不声称）：</b>174 条术语已完成 DP 三科 Guide 课程映射，但未逐条核对 IB 官方 Glossary 的定义；38 个指令动词未逐项对照各科指南；Physics／Chemistry 的 Compare 仍为 PENDING；页面上没有一条标为「已核对」的内容超出既有记录。</div>
+
+<h3>2027-01-01 术语课程映射复核（当轮版本：知识体系 v2.5／词汇表 v0.2）</h3>
+<p>由另一路独立审校完成：174 条核心术语 × DP Biology / Physics / Chemistry Guide（First assessment 2025）。映射清单在 2027-01-01 只做<b>一致性复核</b>——174 条与词汇表逐条一致（同序、同分组）；工作簿 522 个学科-词条单元逐格读出汇总，与工作簿自带统计、页面数字三方一致；工作簿统计表逐项加总无误。<b>未重新下载 Guide 原文</b>（ibo.org PDF 返回 403／Cloudflare），因此这不是对每条映射的二次原文核验。</p>
+<div class="ts">
+<table>
+  <thead><tr><th>学科</th><th>课程内容</th><th>技能/实验</th><th>器材点名</th><th>技能有依据·器材未点名</th><th>概念/IA/语境</th><th>有依据小计</th><th>未找到</th><th>相关单元</th><th>不适用</th></tr></thead>
+  <tbody>
+    <tr><td>Biology</td><td>36</td><td>26</td><td>1</td><td>6</td><td>10</td><td><b>79</b></td><td>8</td><td>87</td><td>87</td></tr>
+    <tr><td>Physics</td><td>33</td><td>27</td><td>0</td><td>8</td><td>12</td><td><b>80</b></td><td>10</td><td>90</td><td>84</td></tr>
+    <tr><td>Chemistry</td><td>34</td><td>24</td><td>0</td><td>11</td><td>10</td><td><b>79</b></td><td>12</td><td>91</td><td>83</td></tr>
+    <tr><td><b>合计</b></td><td><b>103</b></td><td><b>77</b></td><td><b>1</b></td><td><b>25</b></td><td><b>32</b></td><td><b>238</b></td><td><b>30</b></td><td><b>268</b></td><td><b>254</b></td></tr>
+  </tbody>
+</table>
+</div>
+<div class="note"><b>口径更正（三处，已在页面按此写）：</b>
+① <b>268 不是「268 条有效映射」</b>——它是相关学科-词条单元，其中 30 个是未找到；<b>有依据的是 238 个</b>。
+② <b>30 是单元数，不是 30 个单词</b>——落在 15 个词条上；其中 13 个词条在所有适用学科均无独立条目，control group（Biology 有概念对应）与 calibration（Biology／Physics 有技能依据）属部分学科有依据。
+③ <b>30 个单元里 18 个来自 6 个基础器材名</b>（beaker、Bunsen burner、clamp stand、Petri dish、test tube、tripod）——三科均未点名这些器材。</div>
+<div class="ts">
+<table>
+  <thead><tr><th>工作簿自身待修的旧文字</th><th>说明</th></tr></thead>
+  <tbody>
+    <tr><td>「总览」写审校对象为知识体系 v2.3</td><td>实际 174 条与 v2.4 完全一致（脚本比对）；属版本标注滞后，建议改为 v2.4／v2.5。</td></tr>
+    <tr><td>「参考来源与边界」第 9 行仍写「本轮未逐一搜索每个词在各科 Guide 的出现位置」</td><td>与「官方课程映射」表的 174×3 逐项结论矛盾，应为上一轮残留；建议删除或改写为「已完成课程映射；仍未逐条核对 Glossary 定义」。</td></tr>
+  </tbody>
+</table>
+</div>
+<div class="ts">
+<table>
+  <thead><tr><th>落点</th><th>改动</th><th>版本</th></tr></thead>
+  <tbody>
+    <tr><td>知识体系 2.5</td><td>审校状态更新为「课程映射已完成（238／268 有依据，30 未找到；课程映射≠Glossary）」；5 处译名修订：alkali／base、dilute、yield、refute the hypothesis、friction</td><td>v2.4 → <b>v2.5</b></td></tr>
+    <tr><td>词汇表</td><td>页首状态与图例；05 节新增课程映射统计、15 个「未找到」词条逐科表、边界提醒；「未做的事」改写；5 处译名同步</td><td>v0.1 → <b>v0.2</b></td></tr>
+    <tr><td>首页 index／README</td><td>版本号、词汇表卡片、适用范围表「检索层」行、更新说明</td><td>—</td></tr>
+    <tr><td>映射清单</td><td>§五「仍未做」改写；新增课程映射一节</td><td>—</td></tr>
+  </tbody>
+</table>
+</div>
+<div class="note"><b>未并入：</b>审校工作簿另给出 5 条「拆成独立词条／按词性拆分」建议（alkali／base、dilute、yield）与 55 条「补充限定」——本版只改 5 处译名，拆条会改变 174 条计数，均留待决定。词汇表来源状态仍全部为 Teaching，<b>Official 仍 0 条</b>：课程映射不等于 IB 官方 Glossary 收录。映射清单的 27 项文件间映射不因术语课程映射而改变。</div>
+
+
   </details>
 
   <footer>
