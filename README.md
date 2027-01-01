@@ -4,11 +4,11 @@
 
 | 页面 | 文件 | 版本 |
 |---|---|---|
-| 知识体系 | [knowledge.html](https://zrrrr9527.github.io/science-english/knowledge.html) | v2.9 · 8 章 42 节 |
-| 教学标准 | [standard.html](https://zrrrr9527.github.io/science-english/standard.html) | v2.6 · 25 核心词 + 6 扩展 |
+| 知识体系 | [knowledge.html](https://zrrrr9527.github.io/science-english/knowledge.html) | v3.0 · 8 章 42 节 |
+| 教学标准 | [standard.html](https://zrrrr9527.github.io/science-english/standard.html) | v2.7 · 25 核心词 + 6 扩展 |
 | 映射清单（编制参考） | [mapping.html](https://zrrrr9527.github.io/science-english/mapping.html) | 27 项映射（18 已同步 / 8 仅使用版 / 1 待核）；不编号，不作为学习入口 |
-| 范文与例句 | [models.html](https://zrrrr9527.github.io/science-english/models.html) | v1.4 · 36 句 / 12 短答 / 6 范文 |
-| 科学英语词汇表 | [glossary.html](https://zrrrr9527.github.io/science-english/glossary.html) | v0.7 · 174 术语 / 32 组辨析 / 30 表达 / 15 误用 |
+| 范文与例句 | [models.html](https://zrrrr9527.github.io/science-english/models.html) | v1.5 · 36 句 / 12 短答 / 6 范文 |
+| 科学英语词汇表 | [glossary.html](https://zrrrr9527.github.io/science-english/glossary.html) | v0.8 · 174 术语 / 32 组辨析 / 30 表达 / 15 误用 |
 | 科学英语小视频 | [videos.html](https://zrrrr9527.github.io/science-english/videos.html) | 12 集 · 每集 3–5 条相关词汇 |
 
 ## 五个学习入口
@@ -35,4 +35,4 @@
 
 全部内容为教学材料，非 IB 官方出版物，也不等同于任何考试的评分标准。
 
-更新：2027-01-01 B02／C02 口径同步（知识体系 v2.9／教学标准 v2.6／范文与例句 v1.4／词汇表 v0.7：补 Kelvin 限定、改 ER-PHY-01 证据—结论表达）；2027-01-01 上游同步（知识体系 v2.8／教学标准 v2.5／范文与例句 v1.3／词汇表 v0.6：统一 egestion 排遗边界、SE-GEN-030 随机误差新定义、§4.5 区分 end point 与 equivalence point 并删 blank titration；videos.html 中 C03 改标「生物术语辨析 · Egestion / Excretion」）；2026-12-31（小版本准确性修订：六词对照表数值与外推、Suggest／Explain 绝对化表述、首页裁决规则与适用范围、术语审校状态、Criterion D 全称）；2027-01-01 新增第五页「科学英语词汇表」，并补齐 2.6／3.4 易混词对至 18 组；2027-01-01 词表 v0.2：完成 174 条术语的三科 Guide 课程映射（238／268 单元有依据，30 单元未找到）；2027-01-01 学生端一致性修订：知识体系 v2.6（Estimate 定义、术语译名、章节锚点）、教学标准 v2.4（核心术语译名统一）、词汇表 v0.3（欧姆定律例句加恒温条件、知识链接；范文 SE-PHY-008 同步）、首页改为学生导读并新增 about.html（编制说明）。 2027-01-01 视频互链：新增 `science_video_glossary_map.py` 统一映射（12 集 53 条相关词汇、39 个词汇回链锚点）；视频索引页加「相关词汇」区与逐集锚点；词汇表升 v0.4（条目锚点、回链接口）。2027-01-01 视频上线：12 支 MP4（ASCII 文件名）与 `videos.html` 部署到站点根目录；词汇表升 v0.5，词汇→视频回链激活。2027-01-01 收尾补丁：知识体系 v2.7（2.5 只留学生说明，审校统计移入 About）、范文 v1.2（SE-BIO-009 标明为简化表达并补净移动落点）、A01 卡片标题限定 Biology 2025、时长统一为约 1–2 分钟、映射清单改为编制参考、学习入口改为五项编号 01–05、首页新增查词搜索栏。
+更新：2027-01-01 C03 同化与生物量生产边界修订（知识体系 v3.0／教学标准 v2.7／范文与例句 v1.5／词汇表 v0.8）；2027-01-01 B02／C02 口径同步（知识体系 v2.9／教学标准 v2.6／范文与例句 v1.4／词汇表 v0.7：补 Kelvin 限定、改 ER-PHY-01 证据—结论表达）；2027-01-01 上游同步（知识体系 v2.8／教学标准 v2.5／范文与例句 v1.3／词汇表 v0.6：统一 egestion 排遗边界、SE-GEN-030 随机误差新定义、§4.5 区分 end point 与 equivalence point 并删 blank titration；videos.html 中 C03 改标「生物术语辨析 · Egestion / Excretion」）；2026-12-31（小版本准确性修订：六词对照表数值与外推、Suggest／Explain 绝对化表述、首页裁决规则与适用范围、术语审校状态、Criterion D 全称）；2027-01-01 新增第五页「科学英语词汇表」，并补齐 2.6／3.4 易混词对至 18 组；2027-01-01 词表 v0.2：完成 174 条术语的三科 Guide 课程映射（238／268 单元有依据，30 单元未找到）；2027-01-01 学生端一致性修订：知识体系 v2.6（Estimate 定义、术语译名、章节锚点）、教学标准 v2.4（核心术语译名统一）、词汇表 v0.3（欧姆定律例句加恒温条件、知识链接；范文 SE-PHY-008 同步）、首页改为学生导读并新增 about.html（编制说明）。 2027-01-01 视频互链：新增 `science_video_glossary_map.py` 统一映射（12 集 53 条相关词汇、39 个词汇回链锚点）；视频索引页加「相关词汇」区与逐集锚点；词汇表升 v0.4（条目锚点、回链接口）。2027-01-01 视频上线：12 支 MP4（ASCII 文件名）与 `videos.html` 部署到站点根目录；词汇表升 v0.5，词汇→视频回链激活。2027-01-01 收尾补丁：知识体系 v2.7（2.5 只留学生说明，审校统计移入 About）、范文 v1.2（SE-BIO-009 标明为简化表达并补净移动落点）、A01 卡片标题限定 Biology 2025、时长统一为约 1–2 分钟、映射清单改为编制参考、学习入口改为五项编号 01–05、首页新增查词搜索栏。
