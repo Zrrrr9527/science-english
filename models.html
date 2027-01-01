@@ -521,8 +521,8 @@ html{scroll-padding-top:58px}
       </div>
       <div class="sx">
         <div class="sx-h"><span class="id">SE-GEN-030</span><span class="fn">Error type</span><span class="tp">Systematic vs random</span><span class="st">DP</span></div>
-        <p class="en">A systematic error shifts all readings in the same direction, whereas random errors scatter the readings around the true value.</p>
-        <p class="cn"><b>拆解</b> 一句给出两类误差的判别标准（方向是否一致），而不是各举三个例子。<br><b>易错</b> 把「操作问题」当第三类。按 §4.8，操作是<b>成因</b>，不是类型。</p>
+        <p class="en">Systematic error shifts the mean away from the true value, whereas random error causes repeated readings to scatter around the mean.</p>
+        <p class="cn"><b>拆解</b> 一句给出两类误差的判别标准（系统误差改变整体中心位置，使均值偏离真值；随机误差使重复读数围绕平均值分散），而不是各举三个例子。<br><b>易错</b> 把「操作问题」当第三类。按 §4.8，操作是<b>成因</b>，不是类型。</p>
       </div>
       <div class="sx">
         <div class="sx-h"><span class="id">SE-GEN-031</span><span class="fn">Limitation</span><span class="tp">Energy transfer</span><span class="st">DP</span></div>
@@ -1031,7 +1031,7 @@ html{scroll-padding-top:58px}
         <span class="lb">参考答案</span>
         <p>The producers fix 48 000 kJ m⁻² yr⁻¹ out of the 1 200 000 kJ m⁻² yr⁻¹ of light incident on the area, so the efficiency of energy capture is about 4.0 %.</p>
         <p>Of the energy in the producers, 4 800 kJ m⁻² yr⁻¹ is transferred to primary consumers, which is 10 % of the energy available at the previous level. Only 480 kJ m⁻² yr⁻¹ reaches secondary consumers, again about 10 %.</p>
-        <p>The energy that is not transferred is lost mainly as heat released by respiration, and some energy leaves the food chain in undigested material egested as faeces. Neither form is available to the next trophic level, so the energy passed on is always much smaller than the energy received.</p>
+        <p>The energy that is not transferred is lost mainly as heat released by respiration, and some of the energy taken in by a consumer remains in undigested material, which is egested as faeces. That material is not assimilated by the consumer, though it may still be used by detritivores and decomposers, so much less energy reaches the next trophic level.</p>
         <p>Because roughly 90 % of the energy is lost at each transfer, the energy available falls by about a factor of ten at every level. After four or five transfers the remaining energy is too small to support a viable population, which is why food chains rarely contain more than about five trophic levels.</p>
         <p>The 10 % figure is an approximation: transfer efficiency varies between organisms and between ecosystems, and the values here apply to this site in this year rather than to food chains in general.</p>
       </div>
@@ -1054,7 +1054,7 @@ html{scroll-padding-top:58px}
       <ul class="ol">
         <li>48 000 / 1 200 000 = 4.0 %；4 800 / 48 000 = 10 %；480 / 4 800 = 10 %。<b>三处算术均已复核。</b></li>
         <li>「能量以热的形式损失」——热是传递中的能量，说 lost as heat 成立；不说 energy is destroyed（违反能量守恒）。</li>
-        <li><b>egestion ≠ excretion</b>：粪便是<b>未消化</b>的食物残余，经<b>排遗</b>（egestion）离开消化道，这部分物质<b>从未进入细胞代谢</b>；excretion（排泄）指代谢废物（CO₂、尿素）的排出。两者机制与来源都不同，不能互换——写 <span class="mono">excreted as faeces</span> 是把两件事压成一件事。同理，尿液是排泄产物，粪便不是。</li>
+        <li><b>egestion ≠ excretion</b>：粪便是<b>未被消化和吸收</b>的食物残余，经<b>排遗</b>（egestion）离开消化道，其中的能量没有被该消费者同化为自身生物量（残余仍可被食腐生物或分解者利用）；excretion（排泄）指代谢废物（CO₂、尿素）的排出。两者机制与来源都不同，不能互换——写 <span class="mono">excreted as faeces</span> 是把两件事压成一件事。同理，尿液是排泄产物，粪便不是。</li>
         <li>「四到五级」用 rarely / about 限定，未写成「必然不超过五级」。</li>
         <li>未把 10 % 说成普适常数（生态学中传递效率常见区间约 5–20 %，但本页不引用未核实的区间，只说明「随生物与生态系统而变」）。</li>
       </ul>
@@ -1423,7 +1423,7 @@ html{scroll-padding-top:58px}
     <div class="qc">
       <div class="l1"><span class="lv">Level 1</span>The method was good because it was accurate and precise. There were some errors but we repeated it three times so the result is reliable.<span class="why">四个形容词（good / accurate / precise / reliable）全都没有依据；「重复三次所以可靠」把精密度当成了准确度——这是评价题最典型的错法。</span></div>
       <div class="l2"><span class="lv">Level 2</span>The method is accurate because the three titres were close together. A limitation is that the end point is difficult to see, so the result may not be exact.<span class="why">比 L1 进步（给了证据、指出局限），但两处不足：①仍把「三次接近」当准确度的证据（它只证明精密度）；②局限没有方向——「可能不准」可以是偏高也可以是偏低，读者无法判断。</span></div>
-      <div class="l3"><span class="lv">Level 3</span>The three titres agree within 0.10 cm³, so the precision is good. Accuracy, however, depends on where the end point is judged: a pale pink that persisted for 30 s was taken as the end point, and stopping consistently early would make every titre too small and the calculated concentration systematically too low. The most useful improvement would therefore be a sharper end point — a pH meter or a blank titration — rather than more repeats, which would only reduce random error.<span class="why">四件事齐：<b>依据（极差 0.10）+ 局限（终点判断）+ 方向（偏小→偏低）+ 针对性改进（换判据，而不是多测）</b>。最后一句点明「多测不管用」，说明评价者真的理解误差性质。</span></div>
+      <div class="l3"><span class="lv">Level 3</span>The three titres agree within 0.10 cm³, so the precision is good. Accuracy, however, cannot be established from this alone: the end point (the observed colour change) need not coincide with the equivalence point (the theoretical stoichiometric point). A possible limitation is that the operator stopped consistently before the true equivalence point; if this occurred, every titre would be too small and the calculated concentration systematically too low. A pH meter can help locate the equivalence point more objectively by recording the pH change; repeating the titration reduces random variation but does not remove a consistent endpoint bias.<span class="why">四件事齐：<b>依据（极差 0.10 → 精密度）+ 局限（end point 与 equivalence point 不必然重合，且以「可能／如果」表述）+ 方向（若提前停止 → 滴定量偏小 → 浓度系统性偏低）+ 针对性改进（pH meter 借滴定曲线定位当量点；重复只减随机波动）</b>。已删去 blank titration：它用于估计空白背景偏差，不是更清晰的终点判定方法。</span></div>
     </div>
   </div>
 
