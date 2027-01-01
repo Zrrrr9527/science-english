@@ -917,8 +917,9 @@ td.eg i{display:block;font-style:normal;color:var(--ink4);font-size:12px;margin-
     });
     cnt.textContent = s ? ('命中 '+n+' 条') : ('共 '+hits.length+' 条');
   }
+  try{ var init=new URLSearchParams(location.search).get('q'); if(init) q.value=init; }catch(e){}
   q.addEventListener('input',run);
-  document.querySelectorAll('.nav a[href^="#"]').forEach(function(a){
+  document.querySelectorAll('.pagetoc a[href^="#"]').forEach(function(a){
     a.addEventListener('click',function(){ q.value=''; run(); });
   });
   run();
